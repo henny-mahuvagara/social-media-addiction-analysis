@@ -50,6 +50,25 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+### Screenshots
+
+## 📸 Dashboard Preview
+
+### Main Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Screen Time & Sleep Quality Analysis
+
+![Screen Time](screenshots/screen-time.png)
+
+### Country-wise Analysis
+
+![Country Analysis](screenshots/country-analysis.png)
+
+### Correlation Heatmap
+
+![Heatmap](screenshots/heatmap.png)
 
 ## 📊 Dashboard Features
 
