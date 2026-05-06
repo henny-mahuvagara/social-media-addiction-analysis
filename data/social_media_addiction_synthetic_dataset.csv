@@ -1,0 +1,1001 @@
+user_id,age,gender,country,daily_screen_time_minutes,time_of_day_usage,platforms_used,usage_duration_per_session_minutes,sessions_per_day,sleep_quality_1_5,reported_compulsion_level_1_5,mood_before_after_usage,self_reported_anxiety_depression_score_PHQ4,date
+U10000,21,Male,UK,239,Afternoon,"YouTube, Facebook, Twitter",7,7,5,2,Neutral,2,2024-01-01 00:00:00
+U10001,34,Male,India,168,Morning,"TikTok, Snapchat, Instagram",16,8,4,1,Worsened,2,2024-01-01 01:00:00
+U10002,43,Male,USA,258,Morning,"Facebook, Twitter",12,4,4,2,Worsened,2,2024-01-01 02:00:00
+U10003,29,Female,UK,292,Evening,"Instagram, Facebook, Snapchat",10,12,5,4,Neutral,2,2024-01-01 03:00:00
+U10004,25,Female,India,250,Evening,"Instagram, TikTok",27,4,4,2,Improved,4,2024-01-01 04:00:00
+U10005,22,Male,USA,241,Afternoon,"Snapchat, Instagram, Twitter",7,6,4,1,Worsened,3,2024-01-01 05:00:00
+U10006,43,Female,India,156,Evening,Instagram,10,9,5,2,Worsened,3,2024-01-01 06:00:00
+U10007,35,Female,Germany,224,Afternoon,Snapchat,12,9,4,2,Neutral,2,2024-01-01 07:00:00
+U10008,21,Male,USA,152,Evening,"YouTube, Instagram",14,8,5,1,Improved,0,2024-01-01 08:00:00
+U10009,40,Male,Canada,208,Afternoon,Instagram,10,8,3,2,Improved,2,2024-01-01 09:00:00
+U10010,33,Female,USA,95,Late Night,"Snapchat, Twitter, YouTube",15,11,5,1,Worsened,0,2024-01-01 10:00:00
+U10011,37,Female,India,95,Late Night,"TikTok, Twitter, Facebook",20,12,5,3,Improved,0,2024-01-01 11:00:00
+U10012,25,Female,USA,196,Evening,"Twitter, Snapchat",23,8,4,2,Neutral,2,2024-01-01 12:00:00
+U10013,25,Female,Germany,171,Afternoon,"Snapchat, TikTok, Twitter",22,8,4,1,Improved,2,2024-01-01 13:00:00
+U10014,38,Female,USA,217,Afternoon,"Instagram, YouTube, Snapchat",3,6,5,3,Improved,5,2024-01-01 14:00:00
+U10015,35,Female,Canada,200,Late Night,"Twitter, TikTok, Facebook",21,13,4,2,Improved,0,2024-01-01 15:00:00
+U10016,18,Female,Australia,212,Afternoon,"Instagram, TikTok",21,4,4,1,Improved,3,2024-01-01 16:00:00
+U10017,22,Female,India,252,Afternoon,TikTok,12,12,3,1,Worsened,0,2024-01-01 17:00:00
+U10018,38,Male,India,177,Morning,"YouTube, Snapchat, Instagram",31,4,4,1,Improved,4,2024-01-01 18:00:00
+U10019,17,Male,USA,194,Evening,"YouTube, Facebook, Instagram",26,12,4,2,Improved,1,2024-01-01 19:00:00
+U10020,36,Male,India,311,Evening,"Snapchat, Instagram",16,9,3,3,Neutral,3,2024-01-01 20:00:00
+U10021,35,Female,Canada,210,Late Night,"Snapchat, Twitter",13,10,4,2,Worsened,2,2024-01-01 21:00:00
+U10022,16,Female,Australia,197,Afternoon,"Twitter, YouTube, Snapchat",31,10,5,2,Worsened,3,2024-01-01 22:00:00
+U10023,38,Female,India,215,Afternoon,Twitter,17,8,3,3,Improved,0,2024-01-01 23:00:00
+U10024,26,Male,India,198,Late Night,"Facebook, TikTok",18,6,5,2,Improved,2,2024-01-02 00:00:00
+U10025,44,Male,Canada,160,Late Night,"TikTok, YouTube",18,11,4,1,Neutral,1,2024-01-02 01:00:00
+U10026,20,Male,India,140,Afternoon,Snapchat,36,8,5,1,Worsened,5,2024-01-02 02:00:00
+U10027,16,Male,Canada,156,Evening,"Snapchat, Twitter",16,8,5,1,Improved,0,2024-01-02 03:00:00
+U10028,42,Female,India,271,Afternoon,Twitter,17,10,3,3,Improved,0,2024-01-02 04:00:00
+U10029,35,Male,UK,165,Late Night,TikTok,11,9,4,1,Worsened,4,2024-01-02 05:00:00
+U10030,15,Male,India,199,Morning,Instagram,14,8,4,1,Neutral,3,2024-01-02 06:00:00
+U10031,26,Female,USA,259,Late Night,"Facebook, Snapchat, YouTube",9,3,3,2,Neutral,2,2024-01-02 07:00:00
+U10032,40,Male,USA,190,Evening,"Instagram, Facebook, Snapchat",11,9,5,3,Improved,2,2024-01-02 08:00:00
+U10033,36,Female,USA,254,Evening,"Snapchat, TikTok",3,10,4,3,Improved,2,2024-01-02 09:00:00
+U10034,43,Female,India,102,Morning,Twitter,25,6,5,2,Improved,0,2024-01-02 10:00:00
+U10035,26,Male,UK,200,Evening,"Snapchat, Facebook",19,6,5,1,Improved,2,2024-01-02 11:00:00
+U10036,39,Female,Australia,215,Evening,Twitter,19,6,3,2,Worsened,2,2024-01-02 12:00:00
+U10037,31,Female,India,211,Afternoon,"TikTok, YouTube, Facebook",17,7,4,1,Improved,3,2024-01-02 13:00:00
+U10038,41,Female,India,94,Evening,"TikTok, Facebook",18,11,5,1,Neutral,0,2024-01-02 14:00:00
+U10039,41,Male,India,294,Late Night,"Twitter, TikTok",30,7,3,1,Neutral,2,2024-01-02 15:00:00
+U10040,24,Female,USA,150,Evening,"Snapchat, Instagram",11,8,2,1,Improved,1,2024-01-02 16:00:00
+U10041,42,Female,USA,233,Evening,"Snapchat, Instagram",20,7,4,1,Worsened,1,2024-01-02 17:00:00
+U10042,42,Male,USA,210,Morning,Snapchat,20,9,5,1,Worsened,4,2024-01-02 18:00:00
+U10043,30,Male,India,280,Evening,Instagram,27,3,3,1,Worsened,4,2024-01-02 19:00:00
+U10044,29,Other,India,363,Morning,"YouTube, TikTok",21,4,1,3,Improved,3,2024-01-02 20:00:00
+U10045,44,Female,USA,119,Evening,"TikTok, Instagram",21,14,4,1,Improved,2,2024-01-02 21:00:00
+U10046,44,Male,USA,164,Late Night,"Snapchat, YouTube",7,12,4,1,Improved,0,2024-01-02 22:00:00
+U10047,29,Female,Germany,223,Evening,"Snapchat, YouTube, TikTok",11,12,4,2,Improved,2,2024-01-02 23:00:00
+U10048,44,Male,India,132,Morning,"Instagram, TikTok, YouTube",8,4,3,1,Neutral,4,2024-01-03 00:00:00
+U10049,33,Male,UK,264,Afternoon,"YouTube, TikTok, Snapchat",3,9,4,2,Worsened,4,2024-01-03 01:00:00
+U10050,26,Male,India,269,Evening,Instagram,21,9,5,2,Improved,3,2024-01-03 02:00:00
+U10051,37,Male,India,249,Evening,"Instagram, Facebook",15,9,5,4,Worsened,2,2024-01-03 03:00:00
+U10052,34,Male,UK,226,Late Night,"Facebook, YouTube, Instagram",21,5,5,3,Neutral,2,2024-01-03 04:00:00
+U10053,39,Male,UK,305,Late Night,Instagram,18,12,2,3,Neutral,1,2024-01-03 05:00:00
+U10054,17,Female,Germany,129,Evening,"Snapchat, Twitter, Instagram",19,11,5,1,Improved,1,2024-01-03 06:00:00
+U10055,19,Male,India,214,Afternoon,Snapchat,28,3,3,2,Improved,3,2024-01-03 07:00:00
+U10056,33,Male,India,158,Afternoon,Snapchat,18,1,5,2,Worsened,2,2024-01-03 08:00:00
+U10057,21,Female,UK,272,Morning,"Twitter, Instagram",23,9,3,2,Improved,3,2024-01-03 09:00:00
+U10058,35,Male,USA,81,Afternoon,"Instagram, YouTube",15,9,5,1,Worsened,0,2024-01-03 10:00:00
+U10059,23,Female,India,208,Evening,"Twitter, TikTok",24,6,5,1,Neutral,1,2024-01-03 11:00:00
+U10060,21,Male,India,233,Evening,"Twitter, Facebook, YouTube",8,12,5,1,Worsened,1,2024-01-03 12:00:00
+U10061,32,Male,India,143,Evening,"TikTok, Twitter",3,10,4,1,Worsened,1,2024-01-03 13:00:00
+U10062,18,Male,Australia,166,Morning,Snapchat,34,8,4,1,Improved,3,2024-01-03 14:00:00
+U10063,39,Male,India,211,Afternoon,Twitter,32,8,5,2,Neutral,1,2024-01-03 15:00:00
+U10064,42,Male,India,276,Afternoon,"YouTube, TikTok, Facebook",3,7,5,2,Improved,3,2024-01-03 16:00:00
+U10065,28,Male,India,137,Afternoon,"Snapchat, YouTube",17,10,5,2,Neutral,2,2024-01-03 17:00:00
+U10066,32,Male,India,149,Late Night,YouTube,19,11,4,2,Improved,3,2024-01-03 18:00:00
+U10067,40,Male,India,288,Morning,"TikTok, Twitter",23,7,4,4,Neutral,3,2024-01-03 19:00:00
+U10068,23,Male,USA,190,Evening,"Facebook, Instagram",31,8,5,2,Improved,0,2024-01-03 20:00:00
+U10069,40,Male,India,155,Afternoon,Snapchat,9,13,5,1,Worsened,5,2024-01-03 21:00:00
+U10070,35,Male,Canada,261,Late Night,Instagram,9,9,3,2,Neutral,4,2024-01-03 22:00:00
+U10071,16,Female,India,175,Evening,"YouTube, Twitter",17,2,5,1,Worsened,3,2024-01-03 23:00:00
+U10072,34,Female,USA,281,Afternoon,"TikTok, Instagram, Snapchat",10,6,5,3,Improved,2,2024-01-04 00:00:00
+U10073,42,Male,Australia,163,Evening,YouTube,3,3,5,1,Neutral,1,2024-01-04 01:00:00
+U10074,29,Female,UK,198,Evening,TikTok,16,5,3,2,Improved,0,2024-01-04 02:00:00
+U10075,42,Female,USA,276,Late Night,"YouTube, TikTok",24,12,5,2,Neutral,3,2024-01-04 03:00:00
+U10076,21,Male,India,194,Afternoon,"YouTube, Snapchat",17,7,5,2,Worsened,2,2024-01-04 04:00:00
+U10077,26,Female,India,262,Late Night,Instagram,22,8,3,2,Worsened,3,2024-01-04 05:00:00
+U10078,43,Female,UK,205,Late Night,Twitter,21,5,3,2,Improved,5,2024-01-04 06:00:00
+U10079,22,Male,Germany,348,Late Night,Instagram,9,9,3,4,Worsened,5,2024-01-04 07:00:00
+U10080,29,Male,UK,319,Evening,Instagram,18,8,4,2,Worsened,5,2024-01-04 08:00:00
+U10081,17,Female,USA,117,Evening,TikTok,5,11,4,1,Worsened,2,2024-01-04 09:00:00
+U10082,28,Female,UK,246,Evening,Instagram,13,5,5,1,Neutral,3,2024-01-04 10:00:00
+U10083,31,Male,USA,152,Late Night,TikTok,18,7,5,2,Worsened,2,2024-01-04 11:00:00
+U10084,18,Male,India,223,Evening,"Twitter, Instagram",17,7,5,2,Worsened,0,2024-01-04 12:00:00
+U10085,32,Male,USA,214,Evening,"TikTok, Snapchat",7,3,3,2,Improved,2,2024-01-04 13:00:00
+U10086,22,Female,Germany,136,Evening,TikTok,9,10,5,1,Improved,0,2024-01-04 14:00:00
+U10087,18,Female,India,284,Evening,"Facebook, Twitter",20,7,4,2,Improved,1,2024-01-04 15:00:00
+U10088,16,Male,UK,224,Late Night,"Instagram, Twitter",24,5,5,3,Neutral,4,2024-01-04 16:00:00
+U10089,44,Male,India,190,Morning,"Snapchat, Instagram",16,7,4,2,Worsened,0,2024-01-04 17:00:00
+U10090,20,Female,USA,179,Late Night,YouTube,15,5,4,2,Worsened,0,2024-01-04 18:00:00
+U10091,36,Male,India,219,Evening,"Instagram, YouTube, TikTok",25,7,4,1,Worsened,3,2024-01-04 19:00:00
+U10092,24,Male,USA,238,Late Night,"Facebook, YouTube",11,11,4,2,Neutral,3,2024-01-04 20:00:00
+U10093,18,Female,Canada,201,Evening,Twitter,31,4,4,1,Improved,3,2024-01-04 21:00:00
+U10094,36,Female,India,30,Afternoon,Instagram,7,10,5,1,Improved,3,2024-01-04 22:00:00
+U10095,43,Female,UK,211,Late Night,"Instagram, Facebook, Snapchat",26,9,4,3,Worsened,3,2024-01-04 23:00:00
+U10096,32,Female,Canada,109,Afternoon,YouTube,22,10,5,1,Improved,0,2024-01-05 00:00:00
+U10097,40,Male,Australia,195,Late Night,"Facebook, Twitter",37,10,5,1,Improved,4,2024-01-05 01:00:00
+U10098,26,Male,India,111,Evening,Snapchat,9,7,4,2,Neutral,1,2024-01-05 02:00:00
+U10099,16,Female,India,110,Evening,Facebook,3,5,5,1,Improved,1,2024-01-05 03:00:00
+U10100,24,Male,India,296,Afternoon,"TikTok, Snapchat",27,7,3,3,Improved,1,2024-01-05 04:00:00
+U10101,44,Male,Germany,187,Evening,TikTok,6,5,5,2,Improved,3,2024-01-05 05:00:00
+U10102,18,Male,Australia,182,Afternoon,"Snapchat, YouTube",22,3,5,2,Worsened,0,2024-01-05 06:00:00
+U10103,28,Male,USA,243,Morning,"Twitter, TikTok",27,3,4,2,Improved,4,2024-01-05 07:00:00
+U10104,30,Male,Canada,184,Afternoon,"Snapchat, TikTok, YouTube",21,9,4,1,Worsened,1,2024-01-05 08:00:00
+U10105,29,Male,USA,357,Morning,Twitter,19,10,5,3,Improved,5,2024-01-05 09:00:00
+U10106,22,Male,USA,190,Late Night,"Twitter, Facebook, TikTok",21,8,4,2,Worsened,0,2024-01-05 10:00:00
+U10107,28,Male,India,235,Late Night,"Instagram, YouTube, TikTok",24,6,5,2,Neutral,0,2024-01-05 11:00:00
+U10108,37,Female,Canada,277,Afternoon,YouTube,22,5,3,1,Worsened,2,2024-01-05 12:00:00
+U10109,42,Female,India,322,Evening,Twitter,8,7,4,4,Worsened,4,2024-01-05 13:00:00
+U10110,39,Female,Canada,158,Afternoon,"Twitter, TikTok",32,7,5,2,Neutral,0,2024-01-05 14:00:00
+U10111,44,Female,Canada,180,Evening,Snapchat,18,8,4,1,Worsened,2,2024-01-05 15:00:00
+U10112,22,Female,UK,299,Late Night,"YouTube, TikTok",22,9,4,3,Neutral,5,2024-01-05 16:00:00
+U10113,35,Male,India,266,Late Night,Snapchat,23,11,3,2,Worsened,1,2024-01-05 17:00:00
+U10114,30,Female,India,285,Evening,"Instagram, Twitter, TikTok",27,6,4,3,Neutral,3,2024-01-05 18:00:00
+U10115,27,Female,India,114,Late Night,Facebook,26,8,5,1,Worsened,2,2024-01-05 19:00:00
+U10116,32,Female,India,318,Afternoon,"YouTube, Snapchat, TikTok",19,9,3,3,Worsened,3,2024-01-05 20:00:00
+U10117,29,Male,India,156,Late Night,"Instagram, Twitter, YouTube",18,7,5,1,Improved,2,2024-01-05 21:00:00
+U10118,35,Male,Australia,223,Morning,YouTube,21,6,3,2,Neutral,0,2024-01-05 22:00:00
+U10119,38,Male,USA,199,Evening,Instagram,26,8,4,3,Worsened,3,2024-01-05 23:00:00
+U10120,40,Male,India,148,Evening,"YouTube, Snapchat",9,9,5,1,Worsened,2,2024-01-06 00:00:00
+U10121,39,Female,India,111,Evening,"Twitter, YouTube",23,8,5,1,Worsened,1,2024-01-06 01:00:00
+U10122,42,Female,India,87,Morning,"Instagram, Facebook, Snapchat",10,13,5,1,Improved,4,2024-01-06 02:00:00
+U10123,42,Male,USA,218,Late Night,"Facebook, Instagram, TikTok",32,9,5,1,Neutral,2,2024-01-06 03:00:00
+U10124,42,Other,USA,103,Afternoon,Twitter,20,9,4,1,Neutral,2,2024-01-06 04:00:00
+U10125,27,Female,Australia,130,Evening,"Instagram, TikTok, Twitter",14,11,5,1,Improved,3,2024-01-06 05:00:00
+U10126,23,Male,USA,194,Afternoon,"Snapchat, Facebook, Instagram",21,7,5,2,Neutral,2,2024-01-06 06:00:00
+U10127,43,Male,Germany,30,Afternoon,YouTube,18,7,5,1,Neutral,0,2024-01-06 07:00:00
+U10128,29,Male,Australia,264,Evening,"YouTube, TikTok, Twitter",16,6,4,3,Improved,4,2024-01-06 08:00:00
+U10129,27,Male,India,41,Evening,TikTok,3,6,5,1,Improved,0,2024-01-06 09:00:00
+U10130,15,Male,Australia,204,Afternoon,"Facebook, TikTok, Snapchat",9,12,4,2,Improved,4,2024-01-06 10:00:00
+U10131,39,Male,India,211,Afternoon,"Facebook, TikTok",16,8,4,3,Worsened,3,2024-01-06 11:00:00
+U10132,21,Male,Canada,247,Evening,YouTube,4,8,2,1,Neutral,1,2024-01-06 12:00:00
+U10133,23,Male,India,207,Late Night,Instagram,13,3,5,2,Improved,0,2024-01-06 13:00:00
+U10134,38,Female,Australia,351,Late Night,"TikTok, Twitter",14,11,4,3,Neutral,4,2024-01-06 14:00:00
+U10135,15,Male,Australia,225,Morning,YouTube,11,9,4,3,Improved,3,2024-01-06 15:00:00
+U10136,26,Female,Canada,283,Afternoon,"Twitter, Facebook",24,12,4,2,Worsened,1,2024-01-06 16:00:00
+U10137,22,Male,Canada,159,Morning,"Snapchat, Instagram, Facebook",10,8,5,1,Improved,3,2024-01-06 17:00:00
+U10138,38,Other,India,218,Morning,"TikTok, Facebook",18,5,5,1,Worsened,3,2024-01-06 18:00:00
+U10139,25,Male,India,318,Evening,Twitter,15,6,3,1,Neutral,4,2024-01-06 19:00:00
+U10140,33,Male,India,193,Evening,Twitter,17,5,5,3,Worsened,3,2024-01-06 20:00:00
+U10141,31,Other,India,223,Afternoon,"Facebook, Twitter, YouTube",30,7,3,2,Improved,1,2024-01-06 21:00:00
+U10142,22,Female,UK,278,Afternoon,"TikTok, Facebook",19,10,3,2,Improved,2,2024-01-06 22:00:00
+U10143,17,Female,India,158,Morning,Facebook,20,6,5,1,Worsened,1,2024-01-06 23:00:00
+U10144,17,Male,Germany,58,Late Night,"TikTok, Twitter, Facebook",11,6,5,2,Improved,0,2024-01-07 00:00:00
+U10145,15,Male,USA,227,Late Night,"Instagram, Twitter, TikTok",23,8,3,3,Worsened,3,2024-01-07 01:00:00
+U10146,41,Female,Canada,279,Morning,Twitter,22,7,4,2,Improved,4,2024-01-07 02:00:00
+U10147,19,Female,India,115,Afternoon,"Facebook, YouTube",21,9,4,2,Worsened,0,2024-01-07 03:00:00
+U10148,24,Female,Australia,256,Late Night,"Facebook, Twitter",8,3,5,1,Worsened,2,2024-01-07 04:00:00
+U10149,21,Female,Australia,257,Late Night,Snapchat,13,7,2,3,Worsened,4,2024-01-07 05:00:00
+U10150,40,Male,USA,50,Evening,YouTube,29,11,5,1,Neutral,0,2024-01-07 06:00:00
+U10151,23,Female,USA,144,Morning,"Twitter, YouTube",12,13,4,2,Neutral,1,2024-01-07 07:00:00
+U10152,42,Male,Canada,182,Morning,"Facebook, Twitter",30,6,5,1,Worsened,1,2024-01-07 08:00:00
+U10153,21,Male,India,197,Evening,"Facebook, Snapchat, YouTube",13,4,4,1,Worsened,1,2024-01-07 09:00:00
+U10154,23,Male,USA,157,Afternoon,"Facebook, YouTube",19,9,5,1,Improved,0,2024-01-07 10:00:00
+U10155,22,Female,India,154,Morning,Twitter,16,5,5,1,Neutral,4,2024-01-07 11:00:00
+U10156,26,Male,India,327,Evening,"Instagram, TikTok, YouTube",11,7,2,2,Improved,5,2024-01-07 12:00:00
+U10157,16,Male,India,202,Morning,"YouTube, Instagram",11,7,4,1,Worsened,1,2024-01-07 13:00:00
+U10158,15,Female,India,161,Late Night,TikTok,12,11,4,2,Improved,2,2024-01-07 14:00:00
+U10159,30,Male,India,207,Afternoon,"TikTok, Instagram",19,8,4,2,Neutral,0,2024-01-07 15:00:00
+U10160,37,Female,India,247,Morning,"Twitter, YouTube, Facebook",25,6,4,3,Worsened,4,2024-01-07 16:00:00
+U10161,37,Male,Germany,213,Evening,"YouTube, Twitter, Instagram",18,7,5,2,Worsened,1,2024-01-07 17:00:00
+U10162,44,Female,USA,195,Afternoon,"TikTok, Facebook",17,5,5,1,Worsened,4,2024-01-07 18:00:00
+U10163,38,Female,Germany,164,Late Night,"Snapchat, YouTube",27,5,4,1,Improved,3,2024-01-07 19:00:00
+U10164,19,Male,India,163,Evening,"Facebook, Twitter, YouTube",18,7,4,2,Neutral,1,2024-01-07 20:00:00
+U10165,17,Male,India,168,Afternoon,"Instagram, TikTok",13,6,4,1,Worsened,1,2024-01-07 21:00:00
+U10166,26,Male,USA,233,Evening,"Instagram, Twitter, TikTok",10,10,4,1,Worsened,3,2024-01-07 22:00:00
+U10167,22,Male,India,140,Afternoon,"YouTube, Snapchat",28,8,5,1,Worsened,0,2024-01-07 23:00:00
+U10168,36,Other,India,237,Late Night,"Facebook, Instagram, YouTube",15,10,5,2,Worsened,4,2024-01-08 00:00:00
+U10169,41,Male,USA,308,Afternoon,"TikTok, Twitter, Instagram",13,5,3,1,Improved,4,2024-01-08 01:00:00
+U10170,17,Female,India,232,Evening,"Instagram, YouTube, TikTok",12,7,4,2,Worsened,4,2024-01-08 02:00:00
+U10171,15,Male,USA,184,Morning,"Twitter, Instagram",27,9,3,2,Improved,0,2024-01-08 03:00:00
+U10172,17,Female,UK,119,Evening,"YouTube, Instagram",13,5,4,1,Neutral,1,2024-01-08 04:00:00
+U10173,19,Female,India,320,Late Night,Snapchat,25,9,2,2,Worsened,4,2024-01-08 05:00:00
+U10174,29,Female,India,128,Late Night,"YouTube, Snapchat",16,7,5,1,Improved,1,2024-01-08 06:00:00
+U10175,28,Male,Canada,269,Afternoon,"Facebook, Twitter",8,6,3,3,Neutral,3,2024-01-08 07:00:00
+U10176,17,Male,USA,254,Afternoon,"Instagram, Facebook",15,12,3,3,Improved,2,2024-01-08 08:00:00
+U10177,15,Male,India,193,Late Night,Twitter,17,11,5,1,Improved,6,2024-01-08 09:00:00
+U10178,19,Female,Germany,191,Late Night,Snapchat,17,5,4,1,Worsened,2,2024-01-08 10:00:00
+U10179,40,Female,India,81,Morning,Snapchat,16,5,5,1,Worsened,1,2024-01-08 11:00:00
+U10180,37,Other,UK,233,Evening,YouTube,15,5,5,3,Improved,4,2024-01-08 12:00:00
+U10181,28,Male,Germany,253,Afternoon,"Facebook, Instagram",11,8,5,3,Neutral,2,2024-01-08 13:00:00
+U10182,21,Female,India,133,Late Night,"Facebook, Instagram",18,5,5,2,Neutral,0,2024-01-08 14:00:00
+U10183,41,Female,India,199,Morning,TikTok,22,10,5,2,Improved,4,2024-01-08 15:00:00
+U10184,23,Male,India,212,Afternoon,Twitter,6,12,5,2,Worsened,2,2024-01-08 16:00:00
+U10185,29,Male,India,250,Late Night,YouTube,28,7,4,2,Neutral,5,2024-01-08 17:00:00
+U10186,29,Female,India,210,Morning,"Instagram, TikTok, Facebook",3,8,5,1,Worsened,4,2024-01-08 18:00:00
+U10187,40,Female,UK,96,Evening,"Facebook, Twitter",18,11,3,1,Improved,0,2024-01-08 19:00:00
+U10188,24,Female,India,172,Evening,"Twitter, Facebook",21,10,4,1,Improved,2,2024-01-08 20:00:00
+U10189,42,Male,USA,225,Afternoon,"Facebook, Snapchat",13,8,4,2,Improved,4,2024-01-08 21:00:00
+U10190,27,Female,Germany,268,Afternoon,Instagram,3,11,4,3,Improved,0,2024-01-08 22:00:00
+U10191,33,Male,Canada,166,Evening,"Instagram, TikTok",17,9,5,1,Worsened,2,2024-01-08 23:00:00
+U10192,21,Male,USA,363,Afternoon,Facebook,19,11,3,2,Improved,5,2024-01-09 00:00:00
+U10193,31,Male,India,77,Evening,YouTube,8,10,5,1,Improved,1,2024-01-09 01:00:00
+U10194,34,Female,USA,170,Late Night,"TikTok, Twitter",11,5,4,1,Worsened,2,2024-01-09 02:00:00
+U10195,43,Female,USA,204,Late Night,"Twitter, Instagram, YouTube",25,13,4,2,Neutral,4,2024-01-09 03:00:00
+U10196,18,Female,India,195,Afternoon,Instagram,18,6,5,2,Improved,0,2024-01-09 04:00:00
+U10197,44,Male,India,123,Morning,Twitter,5,9,5,2,Worsened,3,2024-01-09 05:00:00
+U10198,19,Female,Australia,241,Afternoon,Facebook,21,4,4,1,Improved,3,2024-01-09 06:00:00
+U10199,37,Male,India,235,Afternoon,"Instagram, Twitter",10,10,4,2,Worsened,5,2024-01-09 07:00:00
+U10200,21,Female,India,213,Evening,"Twitter, Instagram, Snapchat",11,5,3,3,Improved,1,2024-01-09 08:00:00
+U10201,27,Male,India,233,Evening,"Snapchat, YouTube, TikTok",19,9,4,2,Neutral,5,2024-01-09 09:00:00
+U10202,29,Male,India,180,Morning,"Snapchat, Facebook",18,7,5,2,Neutral,0,2024-01-09 10:00:00
+U10203,25,Male,Canada,96,Morning,Twitter,14,11,5,1,Improved,1,2024-01-09 11:00:00
+U10204,43,Male,UK,159,Afternoon,Snapchat,13,7,5,1,Neutral,0,2024-01-09 12:00:00
+U10205,18,Female,Canada,220,Evening,"Facebook, Twitter, Snapchat",15,6,4,2,Neutral,4,2024-01-09 13:00:00
+U10206,27,Female,India,221,Afternoon,"YouTube, Instagram",11,12,3,2,Worsened,1,2024-01-09 14:00:00
+U10207,21,Male,India,212,Evening,"Facebook, YouTube",26,9,4,2,Worsened,4,2024-01-09 15:00:00
+U10208,41,Female,USA,248,Afternoon,"Snapchat, Facebook, TikTok",5,7,4,1,Neutral,0,2024-01-09 16:00:00
+U10209,33,Male,India,169,Late Night,"Instagram, Snapchat, Twitter",16,8,5,2,Neutral,1,2024-01-09 17:00:00
+U10210,36,Female,India,211,Late Night,Twitter,6,7,5,2,Neutral,5,2024-01-09 18:00:00
+U10211,42,Female,Canada,250,Afternoon,"TikTok, Instagram",25,8,4,1,Worsened,2,2024-01-09 19:00:00
+U10212,16,Female,India,204,Afternoon,Twitter,16,8,4,2,Neutral,4,2024-01-09 20:00:00
+U10213,24,Male,USA,122,Evening,"TikTok, Snapchat",9,5,5,2,Neutral,2,2024-01-09 21:00:00
+U10214,27,Female,India,142,Afternoon,"TikTok, YouTube",23,6,4,1,Neutral,0,2024-01-09 22:00:00
+U10215,44,Female,India,268,Evening,"Facebook, Snapchat, YouTube",3,7,3,2,Worsened,3,2024-01-09 23:00:00
+U10216,39,Male,India,307,Late Night,"Twitter, Snapchat, Facebook",20,9,4,3,Neutral,6,2024-01-10 00:00:00
+U10217,35,Male,Germany,292,Evening,"TikTok, Instagram, Twitter",27,4,4,2,Improved,3,2024-01-10 01:00:00
+U10218,20,Female,Canada,226,Late Night,"Facebook, Twitter",19,8,5,2,Neutral,1,2024-01-10 02:00:00
+U10219,42,Female,Germany,125,Afternoon,"Instagram, Facebook, TikTok",13,5,4,2,Worsened,2,2024-01-10 03:00:00
+U10220,42,Female,USA,209,Afternoon,"Instagram, TikTok, Facebook",8,11,5,2,Worsened,2,2024-01-10 04:00:00
+U10221,26,Female,India,319,Evening,"Snapchat, TikTok, Twitter",26,8,4,3,Worsened,1,2024-01-10 05:00:00
+U10222,26,Female,USA,253,Afternoon,"Twitter, TikTok",25,6,3,3,Worsened,2,2024-01-10 06:00:00
+U10223,34,Male,USA,195,Evening,Twitter,12,10,4,2,Improved,1,2024-01-10 07:00:00
+U10224,44,Male,Canada,254,Afternoon,TikTok,13,10,4,2,Neutral,3,2024-01-10 08:00:00
+U10225,44,Male,India,121,Morning,"Facebook, TikTok",27,4,5,2,Worsened,0,2024-01-10 09:00:00
+U10226,25,Female,USA,161,Late Night,"Twitter, Snapchat, Instagram",22,13,5,1,Improved,2,2024-01-10 10:00:00
+U10227,40,Male,India,134,Afternoon,Facebook,3,11,5,1,Neutral,0,2024-01-10 11:00:00
+U10228,37,Female,India,242,Late Night,YouTube,16,12,5,2,Worsened,4,2024-01-10 12:00:00
+U10229,42,Female,UK,259,Late Night,"YouTube, TikTok",16,7,3,2,Worsened,4,2024-01-10 13:00:00
+U10230,39,Female,USA,199,Late Night,"TikTok, Twitter, Snapchat",19,12,5,2,Worsened,0,2024-01-10 14:00:00
+U10231,21,Male,India,148,Evening,Snapchat,18,9,4,2,Worsened,4,2024-01-10 15:00:00
+U10232,44,Female,India,208,Evening,"Instagram, Twitter",13,18,4,1,Improved,2,2024-01-10 16:00:00
+U10233,15,Male,USA,175,Late Night,"Facebook, Snapchat",19,5,5,1,Worsened,4,2024-01-10 17:00:00
+U10234,15,Female,Canada,154,Afternoon,Snapchat,14,5,5,1,Improved,3,2024-01-10 18:00:00
+U10235,39,Male,Australia,233,Evening,Instagram,45,10,5,3,Worsened,0,2024-01-10 19:00:00
+U10236,41,Male,Germany,156,Evening,Twitter,18,10,5,3,Improved,0,2024-01-10 20:00:00
+U10237,44,Female,Canada,100,Evening,"Facebook, Instagram, TikTok",17,10,5,1,Improved,4,2024-01-10 21:00:00
+U10238,39,Male,India,115,Evening,"Twitter, YouTube, TikTok",32,6,5,1,Worsened,0,2024-01-10 22:00:00
+U10239,34,Male,UK,97,Afternoon,"Snapchat, Instagram, YouTube",7,9,5,1,Improved,2,2024-01-10 23:00:00
+U10240,27,Female,India,227,Evening,"Instagram, Twitter, Snapchat",17,11,3,1,Worsened,1,2024-01-11 00:00:00
+U10241,23,Female,India,220,Late Night,"Twitter, Snapchat, TikTok",10,4,5,2,Improved,1,2024-01-11 01:00:00
+U10242,17,Female,Canada,217,Afternoon,"YouTube, Facebook, Instagram",23,3,4,1,Improved,2,2024-01-11 02:00:00
+U10243,21,Female,India,251,Late Night,Snapchat,14,6,4,1,Improved,6,2024-01-11 03:00:00
+U10244,20,Female,Australia,293,Evening,"Facebook, TikTok",22,9,4,3,Neutral,4,2024-01-11 04:00:00
+U10245,22,Male,USA,168,Late Night,"Facebook, YouTube, TikTok",22,10,4,1,Improved,0,2024-01-11 05:00:00
+U10246,41,Male,USA,238,Evening,"Twitter, Facebook",24,7,5,3,Improved,3,2024-01-11 06:00:00
+U10247,23,Male,UK,99,Late Night,"TikTok, Facebook, Snapchat",22,5,5,2,Worsened,0,2024-01-11 07:00:00
+U10248,44,Female,Australia,306,Morning,TikTok,16,9,3,2,Improved,0,2024-01-11 08:00:00
+U10249,19,Female,USA,122,Late Night,"Snapchat, Instagram",6,9,5,1,Neutral,2,2024-01-11 09:00:00
+U10250,15,Male,USA,160,Morning,"TikTok, Snapchat, Twitter",26,11,5,2,Worsened,3,2024-01-11 10:00:00
+U10251,33,Male,India,168,Late Night,"Twitter, YouTube, Facebook",29,7,5,1,Neutral,4,2024-01-11 11:00:00
+U10252,24,Female,USA,103,Late Night,Instagram,10,8,4,2,Neutral,2,2024-01-11 12:00:00
+U10253,26,Male,India,212,Afternoon,"Snapchat, Twitter, YouTube",23,12,3,1,Worsened,2,2024-01-11 13:00:00
+U10254,38,Female,UK,224,Afternoon,"YouTube, Instagram, Snapchat",8,4,5,2,Worsened,2,2024-01-11 14:00:00
+U10255,29,Female,USA,196,Late Night,"Twitter, Snapchat, Instagram",19,4,3,2,Worsened,3,2024-01-11 15:00:00
+U10256,41,Female,UK,102,Afternoon,"YouTube, Facebook",21,10,5,1,Worsened,0,2024-01-11 16:00:00
+U10257,36,Male,India,348,Late Night,"Snapchat, YouTube",14,7,3,3,Improved,3,2024-01-11 17:00:00
+U10258,38,Female,India,248,Morning,"TikTok, Twitter",18,9,5,2,Worsened,1,2024-01-11 18:00:00
+U10259,23,Female,UK,394,Morning,"Twitter, TikTok",24,5,2,3,Worsened,4,2024-01-11 19:00:00
+U10260,34,Female,India,153,Late Night,YouTube,17,13,5,1,Worsened,1,2024-01-11 20:00:00
+U10261,31,Female,India,277,Evening,"Twitter, Snapchat",12,10,4,2,Neutral,2,2024-01-11 21:00:00
+U10262,44,Female,India,264,Late Night,"Instagram, Twitter, Facebook",8,9,2,1,Worsened,2,2024-01-11 22:00:00
+U10263,31,Female,Germany,189,Afternoon,"Instagram, TikTok",14,8,4,3,Improved,2,2024-01-11 23:00:00
+U10264,40,Male,UK,308,Evening,"YouTube, TikTok, Instagram",8,10,3,2,Worsened,5,2024-01-12 00:00:00
+U10265,34,Female,India,181,Evening,"Snapchat, Instagram",14,9,5,1,Improved,2,2024-01-12 01:00:00
+U10266,26,Female,India,184,Evening,TikTok,14,5,4,1,Worsened,1,2024-01-12 02:00:00
+U10267,44,Male,India,30,Evening,TikTok,24,13,5,1,Neutral,1,2024-01-12 03:00:00
+U10268,21,Female,Canada,238,Evening,"YouTube, TikTok, Instagram",18,5,5,1,Improved,3,2024-01-12 04:00:00
+U10269,16,Female,UK,117,Evening,"TikTok, Twitter",38,21,5,1,Worsened,2,2024-01-12 05:00:00
+U10270,17,Female,India,171,Afternoon,"Twitter, YouTube",3,3,3,2,Neutral,2,2024-01-12 06:00:00
+U10271,31,Male,India,138,Late Night,Facebook,20,5,5,1,Worsened,4,2024-01-12 07:00:00
+U10272,19,Male,India,184,Afternoon,"Snapchat, Facebook",14,7,5,1,Improved,2,2024-01-12 08:00:00
+U10273,31,Other,UK,241,Evening,"TikTok, Twitter, YouTube",10,6,5,1,Worsened,2,2024-01-12 09:00:00
+U10274,38,Female,Canada,210,Afternoon,"YouTube, Instagram",17,6,4,3,Neutral,1,2024-01-12 10:00:00
+U10275,31,Male,India,259,Evening,Twitter,17,5,4,3,Neutral,4,2024-01-12 11:00:00
+U10276,41,Female,India,298,Evening,"Twitter, Facebook",26,5,4,2,Neutral,2,2024-01-12 12:00:00
+U10277,31,Female,India,184,Afternoon,Instagram,18,7,5,1,Worsened,4,2024-01-12 13:00:00
+U10278,16,Female,Germany,176,Morning,"TikTok, YouTube",12,7,5,1,Worsened,0,2024-01-12 14:00:00
+U10279,16,Female,India,277,Morning,"Snapchat, Instagram",20,14,4,2,Neutral,5,2024-01-12 15:00:00
+U10280,42,Male,Canada,282,Evening,"Instagram, Snapchat",16,11,3,3,Neutral,4,2024-01-12 16:00:00
+U10281,36,Male,USA,261,Late Night,"TikTok, Instagram, Snapchat",8,7,2,1,Neutral,2,2024-01-12 17:00:00
+U10282,37,Male,India,143,Morning,"Facebook, YouTube, Snapchat",16,7,5,1,Worsened,0,2024-01-12 18:00:00
+U10283,19,Female,India,239,Evening,Instagram,19,6,3,3,Worsened,5,2024-01-12 19:00:00
+U10284,15,Male,India,217,Afternoon,"Instagram, YouTube",18,6,4,3,Neutral,5,2024-01-12 20:00:00
+U10285,15,Male,USA,283,Evening,Facebook,20,8,4,3,Improved,2,2024-01-12 21:00:00
+U10286,33,Male,Canada,169,Late Night,"TikTok, YouTube, Snapchat",13,6,5,1,Neutral,3,2024-01-12 22:00:00
+U10287,44,Female,USA,93,Afternoon,TikTok,20,10,5,1,Worsened,3,2024-01-12 23:00:00
+U10288,16,Female,USA,258,Evening,"Facebook, Snapchat, TikTok",18,6,5,2,Improved,4,2024-01-13 00:00:00
+U10289,35,Male,India,30,Morning,Snapchat,19,13,5,1,Worsened,0,2024-01-13 01:00:00
+U10290,26,Male,Germany,158,Morning,"Twitter, TikTok",18,5,4,2,Improved,1,2024-01-13 02:00:00
+U10291,40,Female,Canada,138,Afternoon,"YouTube, TikTok",35,11,4,1,Improved,2,2024-01-13 03:00:00
+U10292,20,Male,India,137,Morning,"Twitter, YouTube",26,7,5,2,Improved,0,2024-01-13 04:00:00
+U10293,37,Male,Germany,157,Evening,"Snapchat, TikTok",20,7,5,1,Worsened,4,2024-01-13 05:00:00
+U10294,18,Male,USA,295,Evening,"Instagram, YouTube",11,1,2,2,Worsened,1,2024-01-13 06:00:00
+U10295,37,Male,USA,267,Evening,"YouTube, Snapchat",15,14,5,3,Improved,2,2024-01-13 07:00:00
+U10296,25,Male,UK,192,Afternoon,Snapchat,30,3,5,1,Neutral,2,2024-01-13 08:00:00
+U10297,38,Female,Canada,289,Afternoon,"TikTok, YouTube, Snapchat",13,7,4,3,Improved,2,2024-01-13 09:00:00
+U10298,41,Male,UK,135,Evening,"Twitter, Instagram, YouTube",16,7,5,2,Worsened,0,2024-01-13 10:00:00
+U10299,31,Female,India,126,Late Night,"Instagram, Twitter, YouTube",16,14,5,1,Worsened,4,2024-01-13 11:00:00
+U10300,20,Male,India,270,Morning,Twitter,20,9,3,3,Improved,6,2024-01-13 12:00:00
+U10301,38,Female,Australia,250,Late Night,Twitter,14,6,5,1,Improved,5,2024-01-13 13:00:00
+U10302,19,Female,India,177,Evening,Facebook,19,7,5,2,Worsened,3,2024-01-13 14:00:00
+U10303,34,Male,India,130,Evening,"TikTok, Snapchat",14,10,5,1,Worsened,5,2024-01-13 15:00:00
+U10304,16,Female,India,312,Evening,Instagram,28,8,4,3,Improved,3,2024-01-13 16:00:00
+U10305,20,Male,India,89,Morning,"Snapchat, Instagram",12,9,5,1,Neutral,0,2024-01-13 17:00:00
+U10306,36,Other,USA,168,Morning,"Twitter, YouTube, Snapchat",25,12,5,1,Worsened,2,2024-01-13 18:00:00
+U10307,25,Male,Australia,226,Evening,"Twitter, Instagram, TikTok",13,9,3,1,Neutral,5,2024-01-13 19:00:00
+U10308,30,Male,India,336,Afternoon,"Instagram, Snapchat",11,6,3,1,Neutral,5,2024-01-13 20:00:00
+U10309,30,Male,India,236,Late Night,Snapchat,12,10,4,1,Neutral,5,2024-01-13 21:00:00
+U10310,15,Other,India,243,Evening,"Facebook, TikTok",4,11,3,1,Neutral,3,2024-01-13 22:00:00
+U10311,23,Female,Australia,170,Morning,"Instagram, Twitter, YouTube",21,4,5,1,Neutral,0,2024-01-13 23:00:00
+U10312,42,Female,USA,249,Evening,Snapchat,8,5,3,2,Worsened,2,2024-01-14 00:00:00
+U10313,41,Male,India,217,Afternoon,"Instagram, TikTok, YouTube",15,9,4,3,Improved,4,2024-01-14 01:00:00
+U10314,20,Female,Canada,98,Evening,"Facebook, TikTok, Twitter",24,9,5,2,Neutral,0,2024-01-14 02:00:00
+U10315,30,Male,Australia,265,Evening,Twitter,23,8,3,1,Improved,3,2024-01-14 03:00:00
+U10316,43,Female,Canada,277,Late Night,"Facebook, Snapchat, Twitter",6,11,4,2,Improved,3,2024-01-14 04:00:00
+U10317,17,Male,Australia,266,Late Night,"YouTube, TikTok, Snapchat",20,6,4,3,Worsened,6,2024-01-14 05:00:00
+U10318,34,Male,India,212,Evening,"TikTok, Twitter, Snapchat",27,6,3,1,Worsened,4,2024-01-14 06:00:00
+U10319,42,Male,Canada,143,Evening,Facebook,12,6,5,2,Improved,3,2024-01-14 07:00:00
+U10320,41,Male,USA,48,Late Night,"TikTok, Snapchat",22,5,5,1,Worsened,1,2024-01-14 08:00:00
+U10321,18,Female,Canada,220,Afternoon,"Facebook, Twitter",8,14,5,1,Improved,1,2024-01-14 09:00:00
+U10322,33,Male,UK,285,Morning,Twitter,21,10,5,1,Neutral,4,2024-01-14 10:00:00
+U10323,40,Female,Canada,279,Afternoon,Twitter,19,9,3,2,Improved,6,2024-01-14 11:00:00
+U10324,17,Male,UK,267,Afternoon,"Twitter, Facebook",23,7,2,3,Neutral,4,2024-01-14 12:00:00
+U10325,33,Female,India,204,Evening,"Facebook, Instagram, TikTok",22,5,4,1,Neutral,1,2024-01-14 13:00:00
+U10326,34,Male,USA,286,Evening,"Snapchat, TikTok",7,7,4,1,Neutral,3,2024-01-14 14:00:00
+U10327,21,Male,Germany,274,Evening,Twitter,19,7,4,2,Neutral,5,2024-01-14 15:00:00
+U10328,34,Female,Australia,180,Morning,"TikTok, YouTube",29,4,3,2,Neutral,1,2024-01-14 16:00:00
+U10329,23,Male,India,257,Evening,"Snapchat, Instagram",3,6,3,2,Neutral,3,2024-01-14 17:00:00
+U10330,15,Male,India,172,Afternoon,TikTok,25,8,5,1,Neutral,0,2024-01-14 18:00:00
+U10331,22,Female,India,247,Evening,"Snapchat, YouTube",30,6,4,2,Worsened,2,2024-01-14 19:00:00
+U10332,21,Female,UK,119,Evening,"YouTube, Twitter, TikTok",6,6,5,1,Worsened,2,2024-01-14 20:00:00
+U10333,32,Male,Canada,124,Afternoon,"Facebook, TikTok",12,12,5,1,Improved,1,2024-01-14 21:00:00
+U10334,22,Male,India,284,Morning,"Twitter, YouTube, Facebook",22,8,5,3,Improved,3,2024-01-14 22:00:00
+U10335,15,Female,USA,275,Morning,Snapchat,10,6,5,3,Worsened,1,2024-01-14 23:00:00
+U10336,25,Male,Canada,254,Late Night,Twitter,28,8,4,2,Improved,2,2024-01-15 00:00:00
+U10337,42,Male,UK,216,Late Night,Snapchat,26,8,5,3,Worsened,6,2024-01-15 01:00:00
+U10338,39,Male,USA,42,Evening,"TikTok, Snapchat, Instagram",6,10,5,1,Neutral,0,2024-01-15 02:00:00
+U10339,39,Female,USA,204,Morning,"Instagram, Snapchat",12,9,5,1,Neutral,3,2024-01-15 03:00:00
+U10340,32,Female,USA,241,Evening,"Twitter, Instagram",24,9,3,1,Improved,1,2024-01-15 04:00:00
+U10341,37,Male,India,172,Evening,"Instagram, Snapchat, YouTube",23,14,4,2,Worsened,2,2024-01-15 05:00:00
+U10342,44,Male,USA,160,Late Night,"Snapchat, Twitter, TikTok",35,9,5,2,Worsened,1,2024-01-15 06:00:00
+U10343,24,Male,UK,311,Morning,YouTube,10,12,4,3,Worsened,5,2024-01-15 07:00:00
+U10344,17,Female,Australia,205,Morning,TikTok,29,8,5,2,Improved,4,2024-01-15 08:00:00
+U10345,21,Male,USA,241,Evening,"TikTok, Twitter",10,7,4,2,Worsened,4,2024-01-15 09:00:00
+U10346,42,Male,Canada,264,Afternoon,"Twitter, TikTok",22,8,4,3,Neutral,3,2024-01-15 10:00:00
+U10347,30,Female,India,139,Afternoon,"YouTube, Instagram",25,8,5,2,Worsened,5,2024-01-15 11:00:00
+U10348,40,Male,USA,223,Morning,YouTube,3,12,4,2,Improved,4,2024-01-15 12:00:00
+U10349,30,Female,India,302,Evening,Twitter,25,8,3,3,Worsened,1,2024-01-15 13:00:00
+U10350,39,Male,India,337,Late Night,"TikTok, Twitter",29,7,3,4,Worsened,6,2024-01-15 14:00:00
+U10351,34,Male,UK,212,Late Night,"Instagram, Snapchat, TikTok",26,9,4,2,Improved,2,2024-01-15 15:00:00
+U10352,42,Male,Germany,193,Evening,Facebook,34,6,4,2,Improved,4,2024-01-15 16:00:00
+U10353,31,Female,India,228,Evening,"YouTube, Snapchat, TikTok",25,7,4,1,Improved,1,2024-01-15 17:00:00
+U10354,16,Female,India,227,Morning,"Facebook, Twitter, Snapchat",13,6,4,3,Improved,2,2024-01-15 18:00:00
+U10355,15,Female,Canada,307,Evening,"Instagram, Snapchat",27,10,5,2,Neutral,5,2024-01-15 19:00:00
+U10356,30,Male,India,140,Afternoon,"Instagram, TikTok, YouTube",13,6,5,1,Worsened,2,2024-01-15 20:00:00
+U10357,44,Female,USA,190,Evening,"Instagram, YouTube, Twitter",18,10,5,1,Improved,2,2024-01-15 21:00:00
+U10358,26,Male,UK,131,Afternoon,"Twitter, Facebook",24,8,4,1,Neutral,0,2024-01-15 22:00:00
+U10359,19,Male,USA,139,Afternoon,"Instagram, TikTok, Twitter",21,9,4,1,Neutral,0,2024-01-15 23:00:00
+U10360,19,Female,India,236,Morning,"Snapchat, Facebook, Twitter",28,11,4,2,Improved,1,2024-01-16 00:00:00
+U10361,41,Male,India,266,Afternoon,"Facebook, Instagram, Snapchat",37,7,5,2,Neutral,0,2024-01-16 01:00:00
+U10362,37,Male,Canada,164,Morning,Instagram,8,10,4,2,Improved,1,2024-01-16 02:00:00
+U10363,23,Male,USA,264,Afternoon,"TikTok, Instagram",15,7,4,3,Neutral,6,2024-01-16 03:00:00
+U10364,23,Male,India,287,Late Night,Instagram,20,7,4,3,Improved,5,2024-01-16 04:00:00
+U10365,17,Male,Canada,345,Evening,Facebook,14,8,3,2,Worsened,3,2024-01-16 05:00:00
+U10366,33,Female,India,214,Evening,"Snapchat, YouTube",17,9,4,2,Improved,1,2024-01-16 06:00:00
+U10367,30,Male,UK,165,Late Night,Instagram,24,9,5,1,Worsened,1,2024-01-16 07:00:00
+U10368,30,Female,India,139,Late Night,"TikTok, Facebook, Instagram",23,8,4,1,Worsened,3,2024-01-16 08:00:00
+U10369,17,Female,Germany,132,Evening,"Snapchat, Facebook",19,9,5,1,Improved,2,2024-01-16 09:00:00
+U10370,34,Male,India,297,Late Night,"YouTube, TikTok",19,5,4,4,Neutral,2,2024-01-16 10:00:00
+U10371,38,Male,India,103,Afternoon,"YouTube, Twitter, Instagram",16,9,5,1,Improved,0,2024-01-16 11:00:00
+U10372,36,Male,India,295,Afternoon,"Instagram, YouTube",29,8,4,2,Worsened,5,2024-01-16 12:00:00
+U10373,38,Female,India,149,Evening,Snapchat,31,11,5,2,Neutral,4,2024-01-16 13:00:00
+U10374,15,Male,Australia,162,Evening,"Instagram, Twitter, Snapchat",26,7,4,1,Worsened,0,2024-01-16 14:00:00
+U10375,38,Female,Germany,199,Evening,"Instagram, Snapchat, TikTok",8,10,5,1,Improved,2,2024-01-16 15:00:00
+U10376,34,Male,India,160,Afternoon,"Instagram, TikTok",15,11,5,1,Improved,2,2024-01-16 16:00:00
+U10377,25,Female,India,275,Morning,Facebook,19,8,4,2,Neutral,3,2024-01-16 17:00:00
+U10378,31,Male,UK,336,Evening,TikTok,10,8,3,3,Improved,5,2024-01-16 18:00:00
+U10379,22,Male,Australia,163,Morning,"YouTube, Instagram, Facebook",18,8,5,2,Neutral,2,2024-01-16 19:00:00
+U10380,18,Female,USA,179,Evening,"Instagram, TikTok",18,8,4,1,Improved,5,2024-01-16 20:00:00
+U10381,20,Female,India,198,Evening,YouTube,26,7,4,2,Worsened,4,2024-01-16 21:00:00
+U10382,22,Male,India,247,Evening,"Instagram, YouTube, TikTok",14,4,4,1,Worsened,2,2024-01-16 22:00:00
+U10383,34,Female,UK,199,Late Night,"Instagram, Twitter, Facebook",27,8,5,2,Improved,2,2024-01-16 23:00:00
+U10384,44,Female,India,307,Late Night,"Twitter, YouTube",10,6,3,3,Neutral,2,2024-01-17 00:00:00
+U10385,17,Female,USA,290,Evening,Twitter,11,7,5,3,Neutral,3,2024-01-17 01:00:00
+U10386,30,Female,India,127,Evening,YouTube,14,8,5,1,Worsened,3,2024-01-17 02:00:00
+U10387,44,Male,Canada,246,Evening,"Facebook, YouTube, Snapchat",18,6,5,2,Neutral,3,2024-01-17 03:00:00
+U10388,39,Male,India,316,Afternoon,"Snapchat, Twitter",3,12,3,3,Improved,7,2024-01-17 04:00:00
+U10389,17,Male,USA,175,Morning,"Snapchat, Twitter, TikTok",21,8,5,2,Improved,0,2024-01-17 05:00:00
+U10390,39,Female,USA,189,Afternoon,"Facebook, Snapchat",31,11,4,1,Neutral,2,2024-01-17 06:00:00
+U10391,43,Female,USA,173,Evening,"Twitter, YouTube",23,7,5,2,Worsened,1,2024-01-17 07:00:00
+U10392,32,Male,India,174,Evening,Instagram,16,5,5,1,Worsened,1,2024-01-17 08:00:00
+U10393,28,Male,USA,93,Late Night,YouTube,9,9,5,1,Improved,1,2024-01-17 09:00:00
+U10394,32,Female,USA,117,Afternoon,"Facebook, Instagram, Snapchat",3,8,5,2,Worsened,0,2024-01-17 10:00:00
+U10395,16,Other,USA,215,Morning,"Snapchat, TikTok, YouTube",4,12,5,1,Worsened,4,2024-01-17 11:00:00
+U10396,36,Female,USA,315,Late Night,"TikTok, Twitter",16,7,4,2,Improved,6,2024-01-17 12:00:00
+U10397,17,Male,UK,167,Morning,"YouTube, Instagram, Twitter",34,8,5,1,Worsened,0,2024-01-17 13:00:00
+U10398,30,Male,Canada,165,Evening,"Snapchat, YouTube",3,6,4,2,Neutral,4,2024-01-17 14:00:00
+U10399,43,Male,India,329,Evening,"TikTok, Instagram",23,11,3,3,Worsened,7,2024-01-17 15:00:00
+U10400,23,Female,Canada,132,Evening,"Twitter, YouTube, Facebook",12,15,4,1,Neutral,2,2024-01-17 16:00:00
+U10401,18,Male,USA,93,Morning,"Instagram, Snapchat",15,14,5,1,Worsened,0,2024-01-17 17:00:00
+U10402,15,Female,India,152,Morning,"Snapchat, Facebook, TikTok",10,8,5,1,Improved,1,2024-01-17 18:00:00
+U10403,18,Male,India,163,Morning,"Facebook, TikTok",7,9,4,2,Worsened,1,2024-01-17 19:00:00
+U10404,15,Female,India,87,Evening,TikTok,19,8,5,1,Improved,2,2024-01-17 20:00:00
+U10405,28,Female,Canada,201,Evening,"Snapchat, Facebook",20,7,4,3,Neutral,2,2024-01-17 21:00:00
+U10406,35,Female,UK,276,Afternoon,YouTube,23,3,3,3,Worsened,3,2024-01-17 22:00:00
+U10407,30,Male,Canada,119,Evening,"YouTube, Snapchat, Instagram",4,6,5,1,Worsened,0,2024-01-17 23:00:00
+U10408,34,Male,USA,216,Late Night,Snapchat,24,6,3,1,Improved,2,2024-01-18 00:00:00
+U10409,38,Male,India,237,Morning,"Instagram, Twitter, TikTok",25,10,2,1,Neutral,2,2024-01-18 01:00:00
+U10410,22,Female,India,204,Evening,YouTube,21,6,3,2,Improved,2,2024-01-18 02:00:00
+U10411,21,Female,India,222,Evening,"Snapchat, Instagram, Facebook",14,8,3,1,Improved,0,2024-01-18 03:00:00
+U10412,17,Female,India,223,Afternoon,"Instagram, Facebook, TikTok",20,9,5,1,Worsened,2,2024-01-18 04:00:00
+U10413,31,Female,India,153,Afternoon,Snapchat,16,8,4,2,Neutral,1,2024-01-18 05:00:00
+U10414,15,Female,India,314,Evening,"Instagram, Facebook, Snapchat",25,11,3,3,Neutral,4,2024-01-18 06:00:00
+U10415,30,Male,USA,297,Late Night,"TikTok, Twitter",15,8,3,2,Worsened,5,2024-01-18 07:00:00
+U10416,26,Female,UK,293,Late Night,TikTok,18,6,2,3,Neutral,3,2024-01-18 08:00:00
+U10417,41,Male,Germany,280,Evening,Snapchat,4,12,4,2,Improved,1,2024-01-18 09:00:00
+U10418,33,Male,Australia,99,Evening,"YouTube, TikTok, Snapchat",20,6,5,1,Neutral,1,2024-01-18 10:00:00
+U10419,36,Female,USA,274,Afternoon,"Facebook, YouTube, Twitter",12,10,3,2,Worsened,2,2024-01-18 11:00:00
+U10420,37,Male,India,255,Evening,TikTok,22,12,4,1,Worsened,2,2024-01-18 12:00:00
+U10421,36,Male,USA,102,Evening,"Facebook, Instagram",24,6,5,1,Neutral,1,2024-01-18 13:00:00
+U10422,28,Female,Canada,194,Afternoon,"Twitter, YouTube, Instagram",13,5,4,1,Improved,1,2024-01-18 14:00:00
+U10423,44,Male,India,229,Evening,Snapchat,18,9,4,2,Neutral,1,2024-01-18 15:00:00
+U10424,20,Female,India,326,Evening,"Snapchat, TikTok",19,11,5,3,Worsened,3,2024-01-18 16:00:00
+U10425,20,Male,Canada,260,Afternoon,"TikTok, YouTube, Snapchat",20,10,4,4,Improved,4,2024-01-18 17:00:00
+U10426,27,Male,India,149,Late Night,"TikTok, Twitter, Instagram",24,10,5,3,Neutral,2,2024-01-18 18:00:00
+U10427,33,Male,USA,328,Morning,"TikTok, Facebook, Twitter",23,9,3,3,Worsened,2,2024-01-18 19:00:00
+U10428,36,Male,USA,213,Afternoon,"Facebook, Instagram",14,9,4,2,Neutral,1,2024-01-18 20:00:00
+U10429,22,Female,India,192,Morning,"YouTube, TikTok, Snapchat",30,11,5,1,Neutral,2,2024-01-18 21:00:00
+U10430,41,Male,India,187,Late Night,"Instagram, YouTube",24,6,4,1,Neutral,1,2024-01-18 22:00:00
+U10431,41,Female,India,96,Evening,"TikTok, Twitter, YouTube",29,4,5,1,Improved,0,2024-01-18 23:00:00
+U10432,16,Male,India,202,Afternoon,TikTok,20,13,3,1,Improved,1,2024-01-19 00:00:00
+U10433,35,Female,India,244,Evening,"TikTok, Snapchat, YouTube",21,9,3,3,Worsened,1,2024-01-19 01:00:00
+U10434,44,Female,Canada,183,Afternoon,"Facebook, YouTube",17,8,3,3,Improved,2,2024-01-19 02:00:00
+U10435,15,Female,India,239,Late Night,"Instagram, Snapchat",14,7,5,2,Improved,2,2024-01-19 03:00:00
+U10436,42,Male,USA,149,Evening,"YouTube, Instagram",25,6,5,2,Neutral,4,2024-01-19 04:00:00
+U10437,29,Male,India,200,Evening,Instagram,20,10,4,1,Worsened,0,2024-01-19 05:00:00
+U10438,15,Male,Australia,232,Late Night,Snapchat,16,8,4,2,Worsened,4,2024-01-19 06:00:00
+U10439,19,Female,India,223,Afternoon,"Facebook, Twitter",9,7,5,1,Improved,3,2024-01-19 07:00:00
+U10440,42,Male,India,97,Morning,"TikTok, Snapchat",30,6,5,1,Worsened,3,2024-01-19 08:00:00
+U10441,43,Female,Australia,179,Evening,"YouTube, Instagram, Snapchat",18,6,5,2,Neutral,4,2024-01-19 09:00:00
+U10442,30,Female,Canada,327,Late Night,"Facebook, Twitter, YouTube",8,11,3,2,Neutral,3,2024-01-19 10:00:00
+U10443,33,Male,India,175,Afternoon,"YouTube, Twitter",18,7,4,2,Worsened,0,2024-01-19 11:00:00
+U10444,18,Female,Canada,211,Morning,"Snapchat, TikTok",16,5,4,2,Improved,2,2024-01-19 12:00:00
+U10445,17,Male,USA,203,Afternoon,Twitter,16,11,4,3,Worsened,0,2024-01-19 13:00:00
+U10446,31,Male,USA,319,Evening,"YouTube, Instagram, TikTok",22,9,4,3,Neutral,5,2024-01-19 14:00:00
+U10447,31,Female,India,300,Afternoon,TikTok,16,4,3,3,Neutral,4,2024-01-19 15:00:00
+U10448,26,Female,India,266,Evening,"Facebook, TikTok",15,8,4,1,Neutral,2,2024-01-19 16:00:00
+U10449,42,Female,UK,141,Late Night,"TikTok, YouTube, Twitter",28,4,3,1,Improved,1,2024-01-19 17:00:00
+U10450,44,Male,USA,235,Evening,"YouTube, Snapchat, TikTok",4,9,4,2,Neutral,1,2024-01-19 18:00:00
+U10451,43,Male,India,249,Afternoon,"Facebook, TikTok, Instagram",17,9,4,2,Improved,3,2024-01-19 19:00:00
+U10452,28,Female,UK,161,Evening,"Twitter, YouTube, Snapchat",25,4,5,2,Improved,0,2024-01-19 20:00:00
+U10453,35,Female,Canada,149,Morning,YouTube,23,9,5,1,Worsened,2,2024-01-19 21:00:00
+U10454,20,Female,India,329,Late Night,Twitter,26,8,3,2,Worsened,4,2024-01-19 22:00:00
+U10455,17,Male,USA,188,Evening,"Snapchat, Twitter, YouTube",34,7,3,2,Improved,3,2024-01-19 23:00:00
+U10456,42,Female,India,323,Afternoon,"Snapchat, Twitter, TikTok",31,5,3,2,Neutral,4,2024-01-20 00:00:00
+U10457,23,Male,Canada,279,Evening,Facebook,8,9,5,2,Neutral,3,2024-01-20 01:00:00
+U10458,19,Male,UK,238,Evening,"TikTok, Twitter",5,5,4,1,Neutral,3,2024-01-20 02:00:00
+U10459,38,Female,Germany,241,Evening,"Twitter, Instagram, TikTok",20,9,3,2,Improved,3,2024-01-20 03:00:00
+U10460,43,Male,India,111,Morning,"Facebook, Twitter, YouTube",7,7,5,1,Worsened,1,2024-01-20 04:00:00
+U10461,31,Female,India,224,Late Night,"Snapchat, Instagram",3,9,3,3,Improved,1,2024-01-20 05:00:00
+U10462,28,Male,India,309,Late Night,TikTok,20,7,3,2,Worsened,2,2024-01-20 06:00:00
+U10463,35,Male,India,257,Evening,Facebook,22,10,4,3,Neutral,3,2024-01-20 07:00:00
+U10464,17,Female,India,220,Late Night,"YouTube, Instagram",31,8,4,1,Worsened,3,2024-01-20 08:00:00
+U10465,42,Female,Australia,329,Afternoon,TikTok,24,6,2,3,Improved,3,2024-01-20 09:00:00
+U10466,15,Female,India,197,Evening,"Twitter, YouTube, TikTok",33,9,4,2,Worsened,4,2024-01-20 10:00:00
+U10467,34,Female,India,166,Evening,TikTok,20,4,4,1,Improved,5,2024-01-20 11:00:00
+U10468,43,Female,Canada,220,Evening,TikTok,8,8,5,1,Worsened,5,2024-01-20 12:00:00
+U10469,35,Female,India,263,Evening,"Instagram, TikTok",24,9,4,2,Neutral,3,2024-01-20 13:00:00
+U10470,37,Female,Canada,89,Afternoon,Twitter,28,11,5,1,Neutral,0,2024-01-20 14:00:00
+U10471,15,Male,India,229,Morning,"Snapchat, TikTok, YouTube",21,6,4,1,Improved,4,2024-01-20 15:00:00
+U10472,17,Female,USA,266,Afternoon,"Facebook, YouTube",29,5,3,2,Improved,4,2024-01-20 16:00:00
+U10473,32,Male,India,191,Afternoon,"Snapchat, Twitter, YouTube",17,10,5,2,Worsened,0,2024-01-20 17:00:00
+U10474,39,Other,India,287,Evening,"Snapchat, Twitter",22,5,4,2,Neutral,3,2024-01-20 18:00:00
+U10475,24,Female,Australia,254,Afternoon,Twitter,16,9,4,2,Neutral,4,2024-01-20 19:00:00
+U10476,36,Male,India,359,Morning,"Twitter, Facebook",37,6,3,3,Improved,3,2024-01-20 20:00:00
+U10477,40,Female,USA,157,Evening,"Facebook, TikTok, Instagram",24,10,4,1,Improved,1,2024-01-20 21:00:00
+U10478,17,Female,India,268,Evening,Twitter,9,4,5,2,Worsened,2,2024-01-20 22:00:00
+U10479,22,Male,India,138,Late Night,"YouTube, TikTok, Twitter",32,10,5,2,Worsened,1,2024-01-20 23:00:00
+U10480,28,Female,Australia,96,Evening,"Facebook, Instagram, TikTok",12,5,5,1,Improved,0,2024-01-21 00:00:00
+U10481,38,Female,India,67,Afternoon,"YouTube, Snapchat, Twitter",18,7,5,1,Neutral,2,2024-01-21 01:00:00
+U10482,32,Male,UK,247,Late Night,"TikTok, Twitter",21,5,4,3,Worsened,2,2024-01-21 02:00:00
+U10483,29,Female,Germany,222,Evening,Instagram,22,8,5,2,Worsened,3,2024-01-21 03:00:00
+U10484,36,Male,USA,176,Morning,"Snapchat, Twitter",21,6,4,2,Improved,2,2024-01-21 04:00:00
+U10485,37,Female,Australia,85,Evening,"TikTok, Instagram",8,9,5,1,Worsened,0,2024-01-21 05:00:00
+U10486,16,Other,India,161,Late Night,"Snapchat, Instagram",21,5,5,2,Neutral,0,2024-01-21 06:00:00
+U10487,41,Female,India,210,Afternoon,TikTok,26,13,3,1,Worsened,2,2024-01-21 07:00:00
+U10488,24,Male,India,265,Afternoon,"Snapchat, TikTok, Twitter",26,8,4,1,Neutral,2,2024-01-21 08:00:00
+U10489,16,Female,UK,208,Morning,"Twitter, Instagram, Facebook",7,10,3,2,Neutral,3,2024-01-21 09:00:00
+U10490,40,Female,Germany,227,Afternoon,"Instagram, Snapchat, Facebook",12,6,3,2,Neutral,4,2024-01-21 10:00:00
+U10491,31,Male,India,183,Evening,"Twitter, Snapchat, TikTok",9,6,4,2,Neutral,0,2024-01-21 11:00:00
+U10492,22,Female,UK,332,Evening,"YouTube, TikTok",20,8,3,3,Neutral,3,2024-01-21 12:00:00
+U10493,15,Male,India,138,Morning,"Instagram, Twitter",5,10,5,2,Worsened,3,2024-01-21 13:00:00
+U10494,23,Female,USA,161,Late Night,"Twitter, Snapchat",9,15,5,2,Neutral,4,2024-01-21 14:00:00
+U10495,25,Male,USA,175,Late Night,YouTube,12,10,5,2,Improved,0,2024-01-21 15:00:00
+U10496,36,Male,Germany,247,Evening,TikTok,3,11,4,2,Improved,4,2024-01-21 16:00:00
+U10497,30,Male,USA,137,Late Night,"YouTube, TikTok",17,8,5,1,Worsened,0,2024-01-21 17:00:00
+U10498,21,Female,India,219,Morning,Facebook,3,9,3,2,Worsened,3,2024-01-21 18:00:00
+U10499,43,Male,India,221,Evening,Instagram,21,6,3,2,Worsened,2,2024-01-21 19:00:00
+U10500,24,Female,India,161,Evening,Facebook,14,7,5,3,Improved,3,2024-01-21 20:00:00
+U10501,37,Male,India,233,Late Night,TikTok,13,5,4,2,Neutral,2,2024-01-21 21:00:00
+U10502,40,Male,India,139,Late Night,"Instagram, Facebook",14,12,5,1,Improved,0,2024-01-21 22:00:00
+U10503,17,Female,Australia,131,Afternoon,"Instagram, Twitter",17,5,5,1,Worsened,1,2024-01-21 23:00:00
+U10504,32,Female,USA,216,Late Night,"Twitter, YouTube",22,13,3,3,Improved,3,2024-01-22 00:00:00
+U10505,39,Male,USA,93,Morning,TikTok,28,11,5,2,Neutral,0,2024-01-22 01:00:00
+U10506,38,Female,India,59,Late Night,"Snapchat, YouTube, Facebook",26,8,4,1,Worsened,0,2024-01-22 02:00:00
+U10507,27,Female,Australia,247,Late Night,"Facebook, TikTok",35,5,4,2,Worsened,1,2024-01-22 03:00:00
+U10508,42,Female,UK,283,Afternoon,Snapchat,23,11,3,1,Improved,2,2024-01-22 04:00:00
+U10509,40,Male,India,177,Evening,"YouTube, Twitter",19,7,5,1,Improved,1,2024-01-22 05:00:00
+U10510,21,Male,UK,163,Morning,"Facebook, Twitter",14,12,3,2,Neutral,3,2024-01-22 06:00:00
+U10511,39,Female,USA,280,Evening,"TikTok, Facebook, Twitter",14,7,1,1,Neutral,3,2024-01-22 07:00:00
+U10512,18,Male,India,129,Evening,"TikTok, Facebook",22,6,5,3,Improved,1,2024-01-22 08:00:00
+U10513,27,Female,USA,114,Evening,"YouTube, Instagram",10,7,5,1,Worsened,1,2024-01-22 09:00:00
+U10514,34,Female,USA,259,Late Night,"Facebook, TikTok",19,7,5,2,Neutral,4,2024-01-22 10:00:00
+U10515,15,Female,India,210,Evening,Instagram,17,3,4,2,Worsened,3,2024-01-22 11:00:00
+U10516,22,Female,Australia,284,Evening,Snapchat,12,6,3,3,Improved,2,2024-01-22 12:00:00
+U10517,28,Other,Canada,60,Late Night,"TikTok, Twitter, Snapchat",9,9,5,1,Improved,0,2024-01-22 13:00:00
+U10518,30,Male,UK,111,Late Night,Facebook,38,10,5,1,Worsened,2,2024-01-22 14:00:00
+U10519,28,Female,USA,211,Morning,"YouTube, Facebook",6,6,4,2,Worsened,1,2024-01-22 15:00:00
+U10520,26,Male,India,239,Late Night,"Snapchat, Facebook, YouTube",17,9,4,3,Worsened,2,2024-01-22 16:00:00
+U10521,33,Male,UK,269,Morning,"Snapchat, TikTok, YouTube",27,8,4,2,Worsened,4,2024-01-22 17:00:00
+U10522,37,Female,USA,222,Late Night,YouTube,22,7,5,2,Improved,2,2024-01-22 18:00:00
+U10523,29,Female,India,221,Afternoon,"Snapchat, TikTok",14,10,5,2,Improved,3,2024-01-22 19:00:00
+U10524,42,Other,USA,182,Morning,TikTok,8,2,4,2,Improved,0,2024-01-22 20:00:00
+U10525,16,Female,Canada,321,Evening,"Instagram, Facebook",19,8,2,2,Worsened,4,2024-01-22 21:00:00
+U10526,16,Male,USA,132,Evening,"Twitter, Snapchat",3,6,5,1,Neutral,1,2024-01-22 22:00:00
+U10527,37,Male,India,235,Afternoon,"YouTube, Twitter",19,11,4,2,Improved,3,2024-01-22 23:00:00
+U10528,36,Female,Canada,140,Morning,TikTok,18,12,5,1,Improved,3,2024-01-23 00:00:00
+U10529,33,Male,India,247,Evening,TikTok,26,12,4,1,Worsened,2,2024-01-23 01:00:00
+U10530,39,Male,India,137,Late Night,"Twitter, TikTok, Instagram",8,9,5,1,Worsened,0,2024-01-23 02:00:00
+U10531,40,Male,India,262,Afternoon,Facebook,15,8,3,2,Worsened,2,2024-01-23 03:00:00
+U10532,44,Male,India,217,Afternoon,Snapchat,21,4,5,2,Neutral,4,2024-01-23 04:00:00
+U10533,43,Male,Canada,332,Evening,"YouTube, Instagram",19,12,3,3,Neutral,4,2024-01-23 05:00:00
+U10534,36,Male,USA,190,Morning,"Twitter, TikTok, YouTube",7,4,4,3,Improved,1,2024-01-23 06:00:00
+U10535,40,Male,India,239,Late Night,"TikTok, Instagram, Twitter",12,5,4,1,Improved,2,2024-01-23 07:00:00
+U10536,40,Male,Australia,155,Late Night,Snapchat,29,5,5,2,Improved,2,2024-01-23 08:00:00
+U10537,36,Other,Australia,189,Evening,Snapchat,20,5,4,1,Improved,2,2024-01-23 09:00:00
+U10538,31,Male,Australia,217,Afternoon,YouTube,4,7,5,2,Neutral,2,2024-01-23 10:00:00
+U10539,34,Male,India,103,Late Night,"Instagram, YouTube",25,7,5,1,Worsened,0,2024-01-23 11:00:00
+U10540,24,Female,USA,110,Evening,"Instagram, TikTok",5,6,4,1,Improved,0,2024-01-23 12:00:00
+U10541,20,Male,Germany,251,Late Night,"TikTok, Snapchat",15,10,4,1,Worsened,3,2024-01-23 13:00:00
+U10542,29,Female,Canada,199,Evening,"Instagram, TikTok, Facebook",22,4,5,2,Improved,3,2024-01-23 14:00:00
+U10543,36,Female,India,168,Late Night,Twitter,27,8,4,1,Neutral,2,2024-01-23 15:00:00
+U10544,25,Male,India,158,Evening,"Snapchat, Facebook, Instagram",3,7,5,2,Neutral,1,2024-01-23 16:00:00
+U10545,42,Male,USA,161,Evening,Instagram,23,6,5,1,Neutral,3,2024-01-23 17:00:00
+U10546,19,Female,Australia,217,Late Night,Twitter,24,9,5,3,Improved,2,2024-01-23 18:00:00
+U10547,15,Female,USA,241,Evening,Instagram,13,8,4,1,Worsened,3,2024-01-23 19:00:00
+U10548,22,Male,USA,63,Evening,"Facebook, Twitter, YouTube",18,12,5,1,Worsened,1,2024-01-23 20:00:00
+U10549,35,Female,India,308,Afternoon,"Snapchat, Instagram",3,11,4,3,Worsened,2,2024-01-23 21:00:00
+U10550,42,Male,UK,303,Evening,"YouTube, Snapchat, Twitter",3,7,5,3,Improved,4,2024-01-23 22:00:00
+U10551,26,Other,Canada,46,Evening,"Facebook, Snapchat",26,6,5,1,Worsened,0,2024-01-23 23:00:00
+U10552,26,Male,India,286,Afternoon,TikTok,13,14,4,3,Neutral,3,2024-01-24 00:00:00
+U10553,19,Female,Canada,283,Morning,Facebook,15,6,4,2,Worsened,4,2024-01-24 01:00:00
+U10554,21,Female,Germany,210,Evening,"Twitter, YouTube",19,15,4,2,Neutral,3,2024-01-24 02:00:00
+U10555,18,Female,India,119,Late Night,"Snapchat, TikTok",15,13,5,1,Worsened,3,2024-01-24 03:00:00
+U10556,20,Female,USA,281,Evening,Instagram,14,8,4,2,Worsened,4,2024-01-24 04:00:00
+U10557,27,Male,India,193,Afternoon,"Snapchat, Facebook, YouTube",21,6,5,1,Worsened,1,2024-01-24 05:00:00
+U10558,34,Male,Canada,248,Evening,"Snapchat, YouTube, Twitter",6,4,5,3,Improved,0,2024-01-24 06:00:00
+U10559,44,Male,USA,365,Morning,Instagram,27,13,3,4,Neutral,4,2024-01-24 07:00:00
+U10560,29,Male,USA,227,Evening,Instagram,16,15,5,3,Neutral,3,2024-01-24 08:00:00
+U10561,17,Female,Canada,145,Afternoon,"Facebook, Twitter",9,8,5,2,Improved,0,2024-01-24 09:00:00
+U10562,37,Male,India,186,Afternoon,"Instagram, Facebook, YouTube",8,9,4,2,Improved,3,2024-01-24 10:00:00
+U10563,22,Male,Australia,154,Afternoon,Snapchat,18,7,4,1,Worsened,2,2024-01-24 11:00:00
+U10564,34,Other,USA,240,Afternoon,"TikTok, Facebook",15,7,4,2,Neutral,2,2024-01-24 12:00:00
+U10565,30,Female,India,153,Morning,"Snapchat, Facebook, YouTube",5,7,5,1,Improved,2,2024-01-24 13:00:00
+U10566,27,Female,UK,176,Afternoon,"YouTube, Instagram, Facebook",13,6,4,1,Neutral,2,2024-01-24 14:00:00
+U10567,32,Other,Canada,120,Evening,"Facebook, Snapchat",11,7,5,1,Improved,1,2024-01-24 15:00:00
+U10568,42,Male,India,200,Evening,Facebook,28,5,5,2,Neutral,0,2024-01-24 16:00:00
+U10569,24,Male,Australia,222,Afternoon,"Twitter, YouTube",19,8,2,2,Neutral,3,2024-01-24 17:00:00
+U10570,44,Female,Australia,30,Late Night,"Facebook, YouTube",30,8,5,1,Neutral,0,2024-01-24 18:00:00
+U10571,33,Female,India,228,Morning,"Instagram, TikTok",12,3,5,1,Worsened,2,2024-01-24 19:00:00
+U10572,31,Male,Germany,206,Evening,"TikTok, Snapchat",15,17,5,1,Improved,3,2024-01-24 20:00:00
+U10573,38,Female,India,156,Morning,Snapchat,21,8,4,1,Worsened,1,2024-01-24 21:00:00
+U10574,33,Male,India,352,Morning,Twitter,22,9,3,2,Worsened,6,2024-01-24 22:00:00
+U10575,42,Male,India,277,Evening,"Snapchat, YouTube, Facebook",23,13,3,4,Improved,4,2024-01-24 23:00:00
+U10576,40,Female,Australia,133,Evening,"Twitter, Snapchat, Facebook",10,11,5,1,Worsened,3,2024-01-25 00:00:00
+U10577,37,Female,UK,268,Late Night,YouTube,11,7,3,3,Neutral,4,2024-01-25 01:00:00
+U10578,40,Female,India,297,Evening,"Instagram, YouTube, TikTok",15,13,4,2,Neutral,3,2024-01-25 02:00:00
+U10579,19,Male,India,219,Late Night,"Twitter, Snapchat",29,9,3,1,Improved,2,2024-01-25 03:00:00
+U10580,40,Female,USA,235,Morning,"Instagram, TikTok, Snapchat",9,11,4,2,Neutral,1,2024-01-25 04:00:00
+U10581,35,Male,India,233,Morning,Facebook,13,6,5,2,Worsened,0,2024-01-25 05:00:00
+U10582,44,Male,Australia,63,Morning,"YouTube, TikTok",23,8,5,1,Improved,2,2024-01-25 06:00:00
+U10583,37,Female,Canada,196,Afternoon,"TikTok, Facebook",23,3,4,1,Improved,1,2024-01-25 07:00:00
+U10584,23,Female,USA,193,Evening,Snapchat,22,4,3,2,Improved,3,2024-01-25 08:00:00
+U10585,26,Female,Germany,310,Evening,Facebook,18,10,4,2,Neutral,1,2024-01-25 09:00:00
+U10586,35,Female,India,233,Morning,Instagram,9,8,4,1,Worsened,2,2024-01-25 10:00:00
+U10587,15,Female,Germany,189,Late Night,"Twitter, Snapchat",12,9,3,1,Neutral,4,2024-01-25 11:00:00
+U10588,40,Female,UK,203,Late Night,"Facebook, Twitter, YouTube",27,8,5,3,Improved,3,2024-01-25 12:00:00
+U10589,40,Male,USA,281,Afternoon,Facebook,24,8,3,2,Neutral,4,2024-01-25 13:00:00
+U10590,15,Male,India,197,Morning,"Snapchat, TikTok, Instagram",7,8,3,2,Neutral,1,2024-01-25 14:00:00
+U10591,29,Male,Australia,161,Afternoon,YouTube,24,6,4,1,Improved,0,2024-01-25 15:00:00
+U10592,16,Male,India,190,Morning,"Facebook, Snapchat, Instagram",28,15,3,1,Neutral,2,2024-01-25 16:00:00
+U10593,44,Female,India,275,Morning,"YouTube, Snapchat, Facebook",18,5,3,2,Improved,1,2024-01-25 17:00:00
+U10594,36,Female,India,244,Evening,YouTube,21,5,3,2,Worsened,3,2024-01-25 18:00:00
+U10595,30,Male,USA,213,Afternoon,"Instagram, Snapchat, Facebook",26,10,5,2,Neutral,4,2024-01-25 19:00:00
+U10596,39,Male,USA,223,Afternoon,YouTube,12,12,4,2,Worsened,1,2024-01-25 20:00:00
+U10597,22,Female,UK,170,Late Night,"Snapchat, Facebook",36,8,4,1,Worsened,3,2024-01-25 21:00:00
+U10598,27,Male,Australia,196,Evening,"Snapchat, TikTok",27,6,3,2,Worsened,4,2024-01-25 22:00:00
+U10599,35,Female,India,163,Late Night,Snapchat,22,7,4,1,Improved,1,2024-01-25 23:00:00
+U10600,15,Female,UK,189,Morning,Twitter,17,3,5,1,Worsened,2,2024-01-26 00:00:00
+U10601,30,Female,India,304,Afternoon,"Snapchat, TikTok, YouTube",21,10,5,3,Worsened,3,2024-01-26 01:00:00
+U10602,43,Female,Australia,134,Evening,Facebook,5,9,5,1,Worsened,1,2024-01-26 02:00:00
+U10603,21,Female,Canada,161,Morning,"TikTok, YouTube, Snapchat",34,6,5,2,Improved,3,2024-01-26 03:00:00
+U10604,19,Male,USA,122,Morning,"TikTok, YouTube",27,16,5,1,Improved,2,2024-01-26 04:00:00
+U10605,36,Female,UK,107,Evening,"TikTok, Instagram, Snapchat",29,10,4,1,Worsened,2,2024-01-26 05:00:00
+U10606,43,Female,India,196,Evening,"Instagram, Twitter, Snapchat",18,9,5,2,Improved,3,2024-01-26 06:00:00
+U10607,37,Male,USA,166,Evening,"YouTube, Snapchat, Facebook",15,8,5,1,Improved,2,2024-01-26 07:00:00
+U10608,17,Female,Canada,333,Evening,Twitter,12,9,4,3,Neutral,2,2024-01-26 08:00:00
+U10609,26,Female,USA,190,Evening,YouTube,24,10,5,2,Worsened,4,2024-01-26 09:00:00
+U10610,40,Female,India,300,Morning,"Instagram, Snapchat, TikTok",13,10,5,1,Neutral,2,2024-01-26 10:00:00
+U10611,30,Female,USA,277,Afternoon,Instagram,16,6,4,1,Worsened,3,2024-01-26 11:00:00
+U10612,33,Female,Canada,195,Afternoon,Facebook,22,7,4,2,Improved,3,2024-01-26 12:00:00
+U10613,19,Female,India,357,Morning,"Snapchat, YouTube, Instagram",12,9,2,3,Improved,2,2024-01-26 13:00:00
+U10614,36,Female,India,228,Late Night,TikTok,26,5,4,2,Neutral,3,2024-01-26 14:00:00
+U10615,39,Female,UK,315,Evening,"Snapchat, Instagram, YouTube",17,5,3,3,Neutral,2,2024-01-26 15:00:00
+U10616,43,Female,Canada,307,Evening,"Twitter, TikTok",5,7,3,3,Neutral,4,2024-01-26 16:00:00
+U10617,28,Female,India,239,Afternoon,"Twitter, Instagram",12,12,3,2,Improved,4,2024-01-26 17:00:00
+U10618,42,Female,India,262,Afternoon,Facebook,28,14,4,2,Improved,2,2024-01-26 18:00:00
+U10619,19,Male,India,253,Afternoon,"Snapchat, Instagram, TikTok",10,7,3,2,Improved,2,2024-01-26 19:00:00
+U10620,29,Female,India,129,Morning,Instagram,25,7,4,2,Worsened,2,2024-01-26 20:00:00
+U10621,31,Female,USA,214,Afternoon,"TikTok, YouTube",18,9,5,3,Neutral,1,2024-01-26 21:00:00
+U10622,44,Male,UK,285,Late Night,Twitter,16,3,4,2,Improved,0,2024-01-26 22:00:00
+U10623,28,Female,UK,316,Evening,"YouTube, Twitter",38,4,4,2,Improved,3,2024-01-26 23:00:00
+U10624,44,Male,USA,159,Evening,Twitter,7,6,4,1,Neutral,2,2024-01-27 00:00:00
+U10625,34,Male,India,247,Evening,Snapchat,12,7,4,3,Worsened,2,2024-01-27 01:00:00
+U10626,19,Female,Canada,220,Late Night,"TikTok, Facebook, Twitter",17,10,5,2,Neutral,3,2024-01-27 02:00:00
+U10627,26,Male,USA,201,Morning,"YouTube, Facebook, Snapchat",37,7,4,1,Improved,4,2024-01-27 03:00:00
+U10628,30,Female,Germany,234,Afternoon,"Twitter, Instagram",17,12,5,1,Neutral,2,2024-01-27 04:00:00
+U10629,40,Female,USA,225,Afternoon,"Snapchat, TikTok",20,10,3,3,Worsened,2,2024-01-27 05:00:00
+U10630,40,Female,India,247,Late Night,"Snapchat, YouTube",15,5,3,3,Neutral,3,2024-01-27 06:00:00
+U10631,30,Male,UK,310,Late Night,Instagram,20,3,3,2,Improved,3,2024-01-27 07:00:00
+U10632,35,Male,India,264,Afternoon,"YouTube, TikTok",15,12,4,2,Worsened,2,2024-01-27 08:00:00
+U10633,21,Female,UK,231,Late Night,"Facebook, Snapchat, Instagram",23,9,3,3,Neutral,5,2024-01-27 09:00:00
+U10634,18,Other,India,340,Late Night,"Twitter, Snapchat",24,7,3,3,Improved,4,2024-01-27 10:00:00
+U10635,15,Female,India,287,Afternoon,"YouTube, TikTok",16,13,4,1,Improved,3,2024-01-27 11:00:00
+U10636,44,Male,Australia,203,Afternoon,Snapchat,8,9,4,1,Neutral,4,2024-01-27 12:00:00
+U10637,44,Female,India,124,Evening,"YouTube, Snapchat, Twitter",18,12,5,1,Worsened,3,2024-01-27 13:00:00
+U10638,19,Female,Canada,140,Late Night,"Twitter, Snapchat",29,9,5,1,Worsened,2,2024-01-27 14:00:00
+U10639,37,Female,India,275,Afternoon,"Facebook, Snapchat",11,9,5,3,Neutral,2,2024-01-27 15:00:00
+U10640,40,Male,USA,165,Late Night,"Facebook, Snapchat, TikTok",20,9,4,2,Worsened,6,2024-01-27 16:00:00
+U10641,24,Female,UK,139,Afternoon,"Instagram, Snapchat",8,3,4,1,Improved,0,2024-01-27 17:00:00
+U10642,36,Female,USA,156,Evening,"Twitter, Snapchat, TikTok",9,2,5,2,Worsened,0,2024-01-27 18:00:00
+U10643,19,Other,India,161,Evening,Instagram,28,8,4,1,Neutral,2,2024-01-27 19:00:00
+U10644,18,Male,India,269,Evening,"Snapchat, TikTok",23,4,3,2,Neutral,2,2024-01-27 20:00:00
+U10645,16,Female,India,199,Late Night,Facebook,20,15,5,2,Improved,0,2024-01-27 21:00:00
+U10646,34,Female,India,113,Late Night,Facebook,3,10,5,2,Improved,1,2024-01-27 22:00:00
+U10647,24,Male,UK,212,Late Night,"Snapchat, Facebook",13,8,4,1,Worsened,2,2024-01-27 23:00:00
+U10648,40,Female,Australia,225,Morning,"Snapchat, TikTok",22,7,3,2,Improved,2,2024-01-28 00:00:00
+U10649,33,Female,Australia,176,Evening,YouTube,6,7,4,1,Improved,2,2024-01-28 01:00:00
+U10650,40,Male,Canada,290,Morning,"YouTube, Snapchat, TikTok",15,11,3,3,Improved,3,2024-01-28 02:00:00
+U10651,15,Male,Canada,180,Evening,Twitter,24,8,5,1,Improved,2,2024-01-28 03:00:00
+U10652,38,Female,UK,287,Evening,"YouTube, Instagram",5,7,4,3,Neutral,5,2024-01-28 04:00:00
+U10653,19,Male,India,251,Evening,"Facebook, Instagram",4,9,5,2,Neutral,4,2024-01-28 05:00:00
+U10654,27,Female,Australia,274,Evening,"Facebook, TikTok",6,3,2,2,Improved,3,2024-01-28 06:00:00
+U10655,18,Male,UK,133,Late Night,"Instagram, Twitter, YouTube",20,9,5,1,Neutral,2,2024-01-28 07:00:00
+U10656,30,Female,USA,216,Morning,YouTube,13,9,4,1,Worsened,4,2024-01-28 08:00:00
+U10657,38,Male,India,206,Evening,YouTube,25,8,5,2,Worsened,1,2024-01-28 09:00:00
+U10658,30,Female,India,110,Afternoon,"Instagram, Facebook",18,8,5,2,Neutral,2,2024-01-28 10:00:00
+U10659,37,Other,USA,287,Morning,"Instagram, TikTok",33,8,3,2,Neutral,3,2024-01-28 11:00:00
+U10660,16,Other,Australia,152,Afternoon,"TikTok, Twitter, Instagram",8,11,5,2,Improved,3,2024-01-28 12:00:00
+U10661,31,Female,USA,167,Late Night,Facebook,20,10,4,1,Neutral,0,2024-01-28 13:00:00
+U10662,42,Male,India,139,Late Night,Twitter,11,8,5,1,Worsened,1,2024-01-28 14:00:00
+U10663,41,Female,Germany,259,Late Night,Twitter,22,12,4,3,Neutral,2,2024-01-28 15:00:00
+U10664,34,Male,India,103,Late Night,TikTok,18,10,4,1,Improved,2,2024-01-28 16:00:00
+U10665,38,Male,India,253,Afternoon,YouTube,10,13,4,1,Neutral,2,2024-01-28 17:00:00
+U10666,26,Male,India,283,Afternoon,"Facebook, Snapchat, YouTube",16,9,3,2,Worsened,2,2024-01-28 18:00:00
+U10667,32,Female,UK,247,Evening,"TikTok, Snapchat",18,10,4,3,Worsened,3,2024-01-28 19:00:00
+U10668,17,Female,Australia,259,Evening,"TikTok, Facebook",13,5,4,3,Worsened,1,2024-01-28 20:00:00
+U10669,42,Female,India,263,Evening,"Twitter, YouTube",23,6,3,1,Improved,0,2024-01-28 21:00:00
+U10670,15,Male,Australia,143,Afternoon,TikTok,9,7,5,1,Improved,3,2024-01-28 22:00:00
+U10671,15,Male,India,310,Evening,Snapchat,34,6,3,2,Worsened,2,2024-01-28 23:00:00
+U10672,43,Other,Australia,177,Evening,"TikTok, YouTube",25,7,4,2,Improved,0,2024-01-29 00:00:00
+U10673,33,Male,Canada,205,Afternoon,Facebook,20,10,3,2,Neutral,1,2024-01-29 01:00:00
+U10674,25,Male,Canada,186,Evening,"YouTube, Instagram",40,8,5,1,Neutral,2,2024-01-29 02:00:00
+U10675,19,Male,India,244,Evening,"Instagram, YouTube",15,8,4,2,Neutral,5,2024-01-29 03:00:00
+U10676,26,Female,Germany,172,Evening,Facebook,22,6,3,1,Neutral,2,2024-01-29 04:00:00
+U10677,17,Female,UK,214,Afternoon,"Instagram, Snapchat",19,5,4,2,Worsened,3,2024-01-29 05:00:00
+U10678,15,Male,India,123,Evening,"YouTube, Facebook, Snapchat",24,6,5,1,Improved,1,2024-01-29 06:00:00
+U10679,15,Male,Canada,291,Morning,"Twitter, Facebook",29,5,3,2,Worsened,4,2024-01-29 07:00:00
+U10680,22,Female,India,256,Afternoon,"Facebook, Snapchat, Twitter",22,8,3,3,Worsened,3,2024-01-29 08:00:00
+U10681,24,Female,Australia,189,Late Night,Twitter,26,5,5,2,Worsened,3,2024-01-29 09:00:00
+U10682,25,Male,India,177,Evening,Snapchat,13,4,5,2,Neutral,0,2024-01-29 10:00:00
+U10683,26,Female,UK,255,Afternoon,"Twitter, YouTube",16,5,4,2,Neutral,3,2024-01-29 11:00:00
+U10684,43,Male,USA,160,Evening,"TikTok, Twitter, Snapchat",31,8,4,2,Worsened,2,2024-01-29 12:00:00
+U10685,27,Male,India,218,Evening,Twitter,22,6,4,2,Neutral,3,2024-01-29 13:00:00
+U10686,26,Female,India,291,Late Night,"Instagram, YouTube, TikTok",19,8,4,4,Neutral,1,2024-01-29 14:00:00
+U10687,28,Male,India,153,Evening,"Twitter, Facebook",11,9,5,1,Improved,1,2024-01-29 15:00:00
+U10688,16,Female,USA,235,Evening,"Facebook, YouTube, TikTok",25,13,5,2,Improved,4,2024-01-29 16:00:00
+U10689,43,Male,India,232,Evening,Instagram,11,9,5,1,Neutral,3,2024-01-29 17:00:00
+U10690,33,Male,USA,203,Morning,Twitter,9,7,4,1,Worsened,5,2024-01-29 18:00:00
+U10691,32,Other,India,174,Afternoon,Twitter,18,7,5,1,Worsened,1,2024-01-29 19:00:00
+U10692,17,Male,India,295,Evening,"Snapchat, Facebook, TikTok",3,8,2,1,Improved,0,2024-01-29 20:00:00
+U10693,37,Female,UK,168,Evening,"YouTube, Snapchat, Twitter",22,6,4,2,Worsened,1,2024-01-29 21:00:00
+U10694,31,Male,India,83,Evening,Twitter,21,7,4,1,Neutral,0,2024-01-29 22:00:00
+U10695,40,Male,Australia,254,Afternoon,"Instagram, Facebook, Twitter",15,13,3,2,Neutral,4,2024-01-29 23:00:00
+U10696,22,Male,Australia,125,Morning,"Twitter, Snapchat, TikTok",15,9,4,1,Worsened,1,2024-01-30 00:00:00
+U10697,43,Female,UK,258,Evening,"Facebook, TikTok, Snapchat",17,6,3,2,Improved,3,2024-01-30 01:00:00
+U10698,40,Male,USA,303,Afternoon,YouTube,11,12,4,4,Worsened,4,2024-01-30 02:00:00
+U10699,24,Female,Australia,254,Evening,YouTube,19,11,2,2,Neutral,4,2024-01-30 03:00:00
+U10700,40,Male,India,284,Morning,"Facebook, Instagram",16,9,3,2,Worsened,0,2024-01-30 04:00:00
+U10701,44,Other,India,351,Evening,"YouTube, Snapchat, Facebook",18,9,4,1,Neutral,1,2024-01-30 05:00:00
+U10702,16,Male,India,277,Late Night,"Twitter, Snapchat",16,8,3,3,Improved,2,2024-01-30 06:00:00
+U10703,33,Female,Canada,233,Afternoon,"Facebook, YouTube, Snapchat",15,3,5,1,Neutral,2,2024-01-30 07:00:00
+U10704,23,Female,India,324,Evening,Snapchat,20,9,3,3,Neutral,4,2024-01-30 08:00:00
+U10705,21,Female,USA,332,Morning,TikTok,24,7,5,4,Improved,4,2024-01-30 09:00:00
+U10706,18,Female,Germany,333,Evening,"Twitter, YouTube",13,6,2,3,Worsened,4,2024-01-30 10:00:00
+U10707,40,Female,Australia,175,Evening,Facebook,21,9,5,2,Neutral,0,2024-01-30 11:00:00
+U10708,35,Female,USA,115,Evening,"TikTok, Twitter, Snapchat",22,6,4,1,Worsened,0,2024-01-30 12:00:00
+U10709,32,Male,India,171,Evening,"Facebook, Twitter",7,9,5,2,Neutral,1,2024-01-30 13:00:00
+U10710,27,Male,Canada,259,Late Night,"TikTok, YouTube, Facebook",25,7,3,2,Neutral,3,2024-01-30 14:00:00
+U10711,25,Female,USA,221,Afternoon,"Twitter, Facebook",34,8,5,2,Worsened,2,2024-01-30 15:00:00
+U10712,43,Female,India,195,Morning,Facebook,17,8,5,1,Worsened,3,2024-01-30 16:00:00
+U10713,38,Female,India,249,Late Night,"TikTok, Facebook",16,12,3,2,Improved,1,2024-01-30 17:00:00
+U10714,18,Female,Australia,107,Evening,"Twitter, TikTok, Facebook",16,12,5,1,Worsened,0,2024-01-30 18:00:00
+U10715,39,Male,UK,219,Late Night,"Snapchat, Facebook",22,6,4,4,Neutral,3,2024-01-30 19:00:00
+U10716,35,Male,Canada,288,Evening,"Facebook, Snapchat",22,11,2,2,Improved,4,2024-01-30 20:00:00
+U10717,43,Female,Australia,248,Late Night,TikTok,5,12,4,2,Neutral,2,2024-01-30 21:00:00
+U10718,39,Male,USA,258,Evening,"Instagram, Facebook, Snapchat",11,14,3,2,Worsened,2,2024-01-30 22:00:00
+U10719,18,Male,USA,321,Evening,Snapchat,22,6,3,3,Worsened,3,2024-01-30 23:00:00
+U10720,24,Female,India,205,Late Night,TikTok,16,9,4,1,Improved,2,2024-01-31 00:00:00
+U10721,19,Male,India,164,Evening,"YouTube, TikTok, Instagram",8,5,5,2,Worsened,1,2024-01-31 01:00:00
+U10722,23,Female,India,293,Afternoon,TikTok,30,10,3,2,Worsened,3,2024-01-31 02:00:00
+U10723,38,Male,Canada,291,Afternoon,"TikTok, YouTube, Twitter",11,9,3,3,Neutral,4,2024-01-31 03:00:00
+U10724,17,Female,USA,249,Afternoon,Instagram,18,6,3,1,Worsened,3,2024-01-31 04:00:00
+U10725,31,Male,Australia,198,Afternoon,"TikTok, YouTube, Instagram",16,5,4,1,Neutral,0,2024-01-31 05:00:00
+U10726,17,Male,India,210,Afternoon,YouTube,9,8,5,1,Improved,5,2024-01-31 06:00:00
+U10727,30,Male,USA,120,Evening,"Twitter, Snapchat",19,7,5,1,Worsened,1,2024-01-31 07:00:00
+U10728,18,Male,USA,287,Evening,"YouTube, TikTok",21,5,4,2,Improved,4,2024-01-31 08:00:00
+U10729,32,Male,USA,285,Evening,"Twitter, Facebook",14,7,4,3,Improved,2,2024-01-31 09:00:00
+U10730,31,Male,UK,118,Evening,"Twitter, Snapchat, Facebook",15,9,5,1,Improved,4,2024-01-31 10:00:00
+U10731,21,Female,India,270,Morning,TikTok,22,7,4,3,Worsened,4,2024-01-31 11:00:00
+U10732,38,Male,USA,238,Morning,"TikTok, Snapchat",3,8,4,2,Neutral,3,2024-01-31 12:00:00
+U10733,37,Female,India,138,Afternoon,"YouTube, TikTok",11,12,5,1,Neutral,1,2024-01-31 13:00:00
+U10734,44,Female,India,125,Evening,"Instagram, Facebook",19,10,5,1,Neutral,0,2024-01-31 14:00:00
+U10735,19,Female,USA,236,Afternoon,"Facebook, Snapchat",13,9,4,3,Improved,5,2024-01-31 15:00:00
+U10736,26,Male,UK,182,Afternoon,Twitter,13,6,3,2,Worsened,3,2024-01-31 16:00:00
+U10737,31,Female,Germany,337,Evening,"Facebook, Twitter",25,7,4,2,Neutral,3,2024-01-31 17:00:00
+U10738,37,Male,USA,276,Late Night,"Snapchat, Facebook, Instagram",12,11,4,4,Neutral,4,2024-01-31 18:00:00
+U10739,27,Male,UK,243,Morning,"YouTube, Instagram",33,8,3,2,Improved,1,2024-01-31 19:00:00
+U10740,37,Other,USA,246,Evening,"Facebook, YouTube",3,2,5,2,Improved,0,2024-01-31 20:00:00
+U10741,39,Male,USA,303,Evening,"Facebook, YouTube, TikTok",3,6,2,2,Worsened,3,2024-01-31 21:00:00
+U10742,17,Female,India,269,Late Night,"Facebook, Twitter",25,12,2,1,Neutral,2,2024-01-31 22:00:00
+U10743,23,Female,India,244,Late Night,Snapchat,10,9,5,1,Worsened,2,2024-01-31 23:00:00
+U10744,44,Female,India,141,Morning,Facebook,10,6,5,2,Improved,1,2024-02-01 00:00:00
+U10745,31,Female,USA,424,Afternoon,"Twitter, YouTube",25,12,1,3,Neutral,3,2024-02-01 01:00:00
+U10746,31,Male,India,132,Late Night,Snapchat,14,6,5,1,Worsened,1,2024-02-01 02:00:00
+U10747,44,Male,India,188,Evening,"Twitter, Snapchat, Instagram",25,9,5,2,Improved,0,2024-02-01 03:00:00
+U10748,34,Female,India,94,Evening,Twitter,13,6,5,2,Neutral,3,2024-02-01 04:00:00
+U10749,30,Male,Germany,247,Evening,"Twitter, YouTube, Facebook",20,4,5,3,Worsened,3,2024-02-01 05:00:00
+U10750,39,Male,India,220,Evening,YouTube,13,9,3,3,Worsened,3,2024-02-01 06:00:00
+U10751,36,Male,USA,263,Late Night,Snapchat,10,6,2,4,Improved,0,2024-02-01 07:00:00
+U10752,27,Male,India,88,Late Night,Facebook,31,4,4,1,Neutral,2,2024-02-01 08:00:00
+U10753,41,Male,USA,287,Evening,YouTube,26,14,2,2,Improved,5,2024-02-01 09:00:00
+U10754,33,Male,India,153,Afternoon,"Instagram, Snapchat",12,4,5,1,Worsened,2,2024-02-01 10:00:00
+U10755,31,Female,India,199,Late Night,Twitter,16,8,4,1,Neutral,3,2024-02-01 11:00:00
+U10756,18,Female,USA,275,Morning,"YouTube, Snapchat",29,8,5,3,Worsened,3,2024-02-01 12:00:00
+U10757,26,Female,India,228,Afternoon,"TikTok, YouTube, Twitter",10,8,4,2,Improved,3,2024-02-01 13:00:00
+U10758,43,Male,India,233,Late Night,Twitter,10,9,3,3,Neutral,5,2024-02-01 14:00:00
+U10759,23,Male,India,265,Afternoon,TikTok,21,11,2,2,Improved,6,2024-02-01 15:00:00
+U10760,33,Male,India,240,Afternoon,"Twitter, Instagram",36,7,4,2,Neutral,3,2024-02-01 16:00:00
+U10761,26,Female,India,186,Morning,Facebook,18,16,5,2,Improved,1,2024-02-01 17:00:00
+U10762,23,Female,India,198,Late Night,"Twitter, Snapchat, Facebook",26,12,4,2,Improved,3,2024-02-01 18:00:00
+U10763,21,Male,Canada,224,Evening,"TikTok, Twitter, Facebook",9,4,3,1,Worsened,1,2024-02-01 19:00:00
+U10764,42,Female,USA,147,Evening,"YouTube, Facebook",20,9,5,1,Improved,1,2024-02-01 20:00:00
+U10765,28,Male,USA,279,Afternoon,"Facebook, TikTok",15,10,4,3,Neutral,2,2024-02-01 21:00:00
+U10766,34,Female,India,230,Late Night,"Instagram, Snapchat",32,11,4,2,Worsened,6,2024-02-01 22:00:00
+U10767,33,Female,Australia,215,Late Night,"Facebook, TikTok, Twitter",30,9,4,2,Worsened,5,2024-02-01 23:00:00
+U10768,40,Female,India,293,Afternoon,"Facebook, Instagram, Twitter",36,6,2,2,Improved,5,2024-02-02 00:00:00
+U10769,29,Female,India,201,Evening,"Snapchat, Instagram, Twitter",12,10,5,1,Worsened,3,2024-02-02 01:00:00
+U10770,30,Female,USA,197,Afternoon,"Twitter, TikTok",18,12,4,1,Improved,1,2024-02-02 02:00:00
+U10771,35,Male,India,176,Late Night,"Facebook, Instagram, YouTube",21,7,2,1,Neutral,2,2024-02-02 03:00:00
+U10772,19,Female,India,234,Evening,Twitter,12,7,3,2,Worsened,5,2024-02-02 04:00:00
+U10773,17,Male,USA,231,Late Night,Facebook,19,7,5,1,Worsened,3,2024-02-02 05:00:00
+U10774,26,Female,Australia,163,Afternoon,"Facebook, Instagram",25,6,4,2,Worsened,3,2024-02-02 06:00:00
+U10775,39,Female,USA,197,Late Night,"Facebook, Instagram",13,13,3,1,Worsened,0,2024-02-02 07:00:00
+U10776,34,Female,UK,163,Late Night,Instagram,12,9,5,1,Improved,3,2024-02-02 08:00:00
+U10777,41,Male,Germany,160,Evening,"Instagram, Snapchat, Twitter",11,8,4,2,Neutral,0,2024-02-02 09:00:00
+U10778,35,Female,India,88,Late Night,Instagram,7,5,5,1,Neutral,1,2024-02-02 10:00:00
+U10779,18,Female,India,193,Afternoon,"Snapchat, TikTok, Twitter",24,5,4,2,Neutral,4,2024-02-02 11:00:00
+U10780,35,Female,India,90,Morning,"Facebook, YouTube, Twitter",12,12,5,1,Improved,2,2024-02-02 12:00:00
+U10781,37,Male,India,177,Evening,"YouTube, Facebook",11,9,5,2,Improved,3,2024-02-02 13:00:00
+U10782,30,Male,India,167,Evening,"TikTok, Twitter",22,14,3,2,Worsened,2,2024-02-02 14:00:00
+U10783,39,Male,Australia,283,Evening,"TikTok, YouTube, Facebook",17,14,4,3,Worsened,0,2024-02-02 15:00:00
+U10784,21,Male,UK,138,Afternoon,"TikTok, Twitter, YouTube",13,9,4,1,Neutral,0,2024-02-02 16:00:00
+U10785,27,Female,USA,156,Evening,TikTok,24,4,4,1,Neutral,3,2024-02-02 17:00:00
+U10786,35,Male,India,183,Afternoon,Snapchat,13,12,3,2,Worsened,3,2024-02-02 18:00:00
+U10787,24,Other,Canada,169,Evening,"Twitter, TikTok",3,7,4,1,Neutral,4,2024-02-02 19:00:00
+U10788,40,Male,Germany,305,Evening,"Instagram, Facebook",28,8,3,3,Worsened,4,2024-02-02 20:00:00
+U10789,21,Male,Canada,130,Evening,TikTok,11,13,5,1,Improved,0,2024-02-02 21:00:00
+U10790,28,Female,India,183,Afternoon,"Snapchat, Facebook, Twitter",12,11,4,1,Neutral,2,2024-02-02 22:00:00
+U10791,40,Female,USA,233,Evening,"TikTok, Facebook",12,6,3,3,Worsened,4,2024-02-02 23:00:00
+U10792,19,Female,India,271,Afternoon,"Twitter, Snapchat, YouTube",18,7,4,2,Worsened,0,2024-02-03 00:00:00
+U10793,17,Female,India,183,Afternoon,"Instagram, TikTok, Twitter",15,6,4,1,Neutral,3,2024-02-03 01:00:00
+U10794,37,Female,India,75,Late Night,Instagram,25,9,5,1,Improved,0,2024-02-03 02:00:00
+U10795,43,Male,USA,199,Late Night,"Facebook, Snapchat, Twitter",31,1,5,2,Worsened,2,2024-02-03 03:00:00
+U10796,25,Other,UK,304,Afternoon,"Snapchat, Facebook, Instagram",12,11,4,3,Neutral,4,2024-02-03 04:00:00
+U10797,25,Other,India,229,Late Night,"Facebook, YouTube",10,10,4,1,Worsened,3,2024-02-03 05:00:00
+U10798,32,Female,India,226,Late Night,"YouTube, Facebook",13,7,4,3,Neutral,5,2024-02-03 06:00:00
+U10799,29,Male,USA,135,Late Night,Twitter,21,9,5,2,Improved,2,2024-02-03 07:00:00
+U10800,26,Female,India,128,Afternoon,Instagram,17,7,5,1,Improved,2,2024-02-03 08:00:00
+U10801,23,Male,India,211,Late Night,"YouTube, Twitter, Snapchat",13,5,3,2,Neutral,3,2024-02-03 09:00:00
+U10802,24,Male,India,110,Afternoon,"TikTok, YouTube, Snapchat",7,4,5,2,Improved,0,2024-02-03 10:00:00
+U10803,40,Male,Canada,264,Afternoon,"Snapchat, Instagram, Facebook",3,4,4,3,Improved,3,2024-02-03 11:00:00
+U10804,26,Male,India,150,Morning,"Instagram, Facebook, Twitter",9,7,4,1,Neutral,0,2024-02-03 12:00:00
+U10805,31,Female,India,208,Evening,"Snapchat, YouTube",28,8,5,2,Neutral,3,2024-02-03 13:00:00
+U10806,43,Female,India,77,Morning,"Twitter, Instagram",21,9,4,1,Improved,0,2024-02-03 14:00:00
+U10807,20,Female,Australia,182,Afternoon,TikTok,16,4,5,1,Improved,3,2024-02-03 15:00:00
+U10808,21,Male,UK,126,Afternoon,"Facebook, Instagram",23,5,4,1,Worsened,4,2024-02-03 16:00:00
+U10809,28,Male,UK,47,Late Night,"TikTok, Snapchat, Twitter",7,2,5,1,Improved,1,2024-02-03 17:00:00
+U10810,27,Male,India,247,Late Night,"YouTube, Twitter",18,7,5,2,Neutral,4,2024-02-03 18:00:00
+U10811,22,Other,USA,324,Afternoon,"Snapchat, Instagram",3,8,4,2,Improved,5,2024-02-03 19:00:00
+U10812,24,Male,India,289,Late Night,TikTok,20,8,3,3,Worsened,3,2024-02-03 20:00:00
+U10813,23,Female,USA,257,Late Night,"Snapchat, Facebook, Instagram",20,7,5,2,Neutral,1,2024-02-03 21:00:00
+U10814,32,Female,Australia,181,Late Night,"Facebook, Snapchat",20,3,4,2,Improved,2,2024-02-03 22:00:00
+U10815,41,Male,USA,266,Morning,"TikTok, Snapchat",27,8,4,3,Improved,2,2024-02-03 23:00:00
+U10816,40,Female,Australia,295,Evening,"YouTube, Instagram",24,3,4,3,Worsened,3,2024-02-04 00:00:00
+U10817,16,Female,UK,219,Late Night,"Twitter, Snapchat, Instagram",8,10,3,1,Worsened,3,2024-02-04 01:00:00
+U10818,19,Female,India,127,Evening,"Twitter, Snapchat, YouTube",27,10,5,1,Neutral,1,2024-02-04 02:00:00
+U10819,43,Female,Australia,175,Afternoon,"YouTube, TikTok",16,6,5,1,Improved,1,2024-02-04 03:00:00
+U10820,19,Male,India,329,Evening,"YouTube, Twitter",3,4,3,3,Neutral,0,2024-02-04 04:00:00
+U10821,20,Male,USA,204,Evening,Facebook,17,5,5,2,Neutral,2,2024-02-04 05:00:00
+U10822,33,Female,India,30,Evening,"Facebook, Twitter",23,9,5,1,Worsened,0,2024-02-04 06:00:00
+U10823,22,Female,India,107,Morning,"Instagram, Snapchat, TikTok",9,3,5,1,Improved,1,2024-02-04 07:00:00
+U10824,30,Male,India,180,Afternoon,"Facebook, Snapchat, TikTok",28,7,5,3,Neutral,3,2024-02-04 08:00:00
+U10825,27,Female,India,282,Late Night,"Snapchat, YouTube, Twitter",10,10,5,1,Improved,6,2024-02-04 09:00:00
+U10826,15,Female,USA,190,Late Night,"Facebook, Snapchat, TikTok",14,6,5,1,Neutral,2,2024-02-04 10:00:00
+U10827,36,Female,USA,283,Morning,YouTube,12,9,2,3,Neutral,4,2024-02-04 11:00:00
+U10828,34,Male,India,173,Late Night,"Facebook, TikTok, Twitter",4,9,5,2,Worsened,2,2024-02-04 12:00:00
+U10829,31,Female,India,72,Afternoon,"Snapchat, Twitter",10,10,5,1,Neutral,3,2024-02-04 13:00:00
+U10830,21,Female,USA,175,Evening,"Facebook, Instagram, YouTube",12,8,4,1,Neutral,1,2024-02-04 14:00:00
+U10831,39,Male,India,234,Late Night,"YouTube, Twitter, Snapchat",16,9,4,1,Improved,1,2024-02-04 15:00:00
+U10832,27,Male,UK,228,Late Night,Facebook,3,6,4,1,Improved,1,2024-02-04 16:00:00
+U10833,18,Other,UK,122,Late Night,"Facebook, YouTube, Twitter",23,8,5,1,Improved,0,2024-02-04 17:00:00
+U10834,18,Male,Canada,185,Afternoon,Instagram,23,11,5,1,Improved,2,2024-02-04 18:00:00
+U10835,20,Female,UK,397,Late Night,"Snapchat, TikTok, Twitter",27,7,2,4,Improved,3,2024-02-04 19:00:00
+U10836,42,Female,India,123,Morning,Instagram,6,8,4,1,Worsened,2,2024-02-04 20:00:00
+U10837,33,Male,UK,256,Evening,"Twitter, Instagram, Snapchat",15,5,3,2,Neutral,0,2024-02-04 21:00:00
+U10838,43,Female,India,63,Evening,"Instagram, Twitter",25,10,5,1,Improved,1,2024-02-04 22:00:00
+U10839,26,Male,India,270,Evening,"YouTube, Instagram",26,9,4,1,Improved,3,2024-02-04 23:00:00
+U10840,36,Female,Canada,147,Afternoon,TikTok,29,3,4,1,Neutral,1,2024-02-05 00:00:00
+U10841,21,Male,India,238,Late Night,Instagram,18,8,5,2,Improved,4,2024-02-05 01:00:00
+U10842,41,Female,Canada,119,Afternoon,YouTube,17,4,5,1,Improved,0,2024-02-05 02:00:00
+U10843,24,Male,Canada,230,Morning,"Snapchat, Twitter, Instagram",5,8,4,2,Neutral,3,2024-02-05 03:00:00
+U10844,40,Male,Australia,146,Evening,TikTok,26,4,5,1,Worsened,1,2024-02-05 04:00:00
+U10845,33,Other,Australia,159,Evening,"Facebook, Twitter, TikTok",14,9,4,1,Neutral,4,2024-02-05 05:00:00
+U10846,21,Male,India,240,Late Night,"YouTube, Snapchat, TikTok",18,8,4,2,Neutral,2,2024-02-05 06:00:00
+U10847,44,Female,India,179,Afternoon,"Twitter, Facebook, Instagram",17,7,4,1,Worsened,3,2024-02-05 07:00:00
+U10848,17,Male,USA,236,Afternoon,"Instagram, Snapchat",3,7,5,2,Improved,4,2024-02-05 08:00:00
+U10849,27,Female,India,196,Late Night,Instagram,11,15,5,2,Improved,4,2024-02-05 09:00:00
+U10850,27,Male,USA,214,Evening,"TikTok, YouTube, Snapchat",21,3,4,2,Neutral,3,2024-02-05 10:00:00
+U10851,32,Other,UK,241,Afternoon,"YouTube, Snapchat",17,11,4,2,Worsened,1,2024-02-05 11:00:00
+U10852,42,Male,UK,185,Evening,YouTube,21,7,5,2,Neutral,3,2024-02-05 12:00:00
+U10853,44,Male,India,140,Evening,"Twitter, Snapchat, YouTube",24,7,4,1,Improved,2,2024-02-05 13:00:00
+U10854,40,Male,India,172,Evening,Instagram,11,10,4,3,Worsened,0,2024-02-05 14:00:00
+U10855,34,Male,India,293,Evening,"TikTok, YouTube, Instagram",13,2,4,2,Improved,1,2024-02-05 15:00:00
+U10856,42,Female,India,218,Late Night,"YouTube, Snapchat",16,9,5,2,Worsened,3,2024-02-05 16:00:00
+U10857,22,Male,Australia,150,Late Night,"YouTube, TikTok, Twitter",24,6,5,1,Worsened,4,2024-02-05 17:00:00
+U10858,43,Female,India,238,Evening,"YouTube, Instagram, Facebook",16,7,3,3,Improved,3,2024-02-05 18:00:00
+U10859,23,Male,India,242,Morning,"Facebook, Twitter",3,7,3,1,Worsened,4,2024-02-05 19:00:00
+U10860,21,Male,India,246,Late Night,"Instagram, YouTube",16,13,3,3,Worsened,3,2024-02-05 20:00:00
+U10861,15,Female,USA,141,Evening,"Facebook, YouTube",23,6,5,1,Worsened,2,2024-02-05 21:00:00
+U10862,17,Female,USA,162,Evening,"Instagram, YouTube",28,7,5,1,Improved,2,2024-02-05 22:00:00
+U10863,27,Male,India,162,Afternoon,Facebook,20,10,5,1,Worsened,2,2024-02-05 23:00:00
+U10864,42,Male,India,184,Late Night,Snapchat,6,7,5,3,Improved,3,2024-02-06 00:00:00
+U10865,44,Male,India,247,Evening,YouTube,14,6,5,1,Worsened,2,2024-02-06 01:00:00
+U10866,39,Female,India,230,Morning,Snapchat,21,14,4,2,Neutral,4,2024-02-06 02:00:00
+U10867,42,Female,UK,236,Evening,"TikTok, Instagram, Facebook",24,10,4,1,Improved,1,2024-02-06 03:00:00
+U10868,31,Male,USA,304,Late Night,"TikTok, Facebook, Instagram",22,9,4,1,Improved,6,2024-02-06 04:00:00
+U10869,39,Female,India,258,Morning,"TikTok, YouTube, Facebook",15,11,2,3,Neutral,3,2024-02-06 05:00:00
+U10870,38,Female,India,200,Late Night,"Twitter, Snapchat",24,7,5,2,Neutral,2,2024-02-06 06:00:00
+U10871,15,Female,Germany,127,Evening,Snapchat,12,5,5,1,Improved,0,2024-02-06 07:00:00
+U10872,20,Female,USA,159,Evening,"Snapchat, Twitter, TikTok",19,4,5,2,Improved,2,2024-02-06 08:00:00
+U10873,35,Male,UK,191,Afternoon,TikTok,23,6,4,1,Neutral,2,2024-02-06 09:00:00
+U10874,20,Male,India,268,Afternoon,"Snapchat, TikTok, YouTube",22,4,4,2,Neutral,2,2024-02-06 10:00:00
+U10875,40,Male,USA,208,Late Night,TikTok,22,10,4,2,Neutral,3,2024-02-06 11:00:00
+U10876,26,Male,India,164,Afternoon,Snapchat,22,13,5,1,Worsened,4,2024-02-06 12:00:00
+U10877,27,Female,USA,158,Late Night,"Snapchat, YouTube",9,6,5,1,Neutral,0,2024-02-06 13:00:00
+U10878,27,Female,Germany,205,Afternoon,"Snapchat, Facebook",18,12,4,2,Improved,4,2024-02-06 14:00:00
+U10879,43,Male,India,272,Morning,"Snapchat, TikTok, YouTube",10,8,4,2,Neutral,5,2024-02-06 15:00:00
+U10880,29,Male,India,321,Morning,TikTok,15,6,2,3,Worsened,1,2024-02-06 16:00:00
+U10881,35,Male,India,195,Evening,"YouTube, Snapchat",8,8,3,1,Improved,1,2024-02-06 17:00:00
+U10882,30,Female,India,206,Late Night,YouTube,20,9,5,2,Neutral,4,2024-02-06 18:00:00
+U10883,36,Male,India,125,Afternoon,"Facebook, Instagram",3,11,5,1,Neutral,2,2024-02-06 19:00:00
+U10884,35,Female,India,345,Afternoon,Twitter,22,6,3,4,Worsened,6,2024-02-06 20:00:00
+U10885,25,Male,Canada,111,Afternoon,YouTube,18,12,5,2,Neutral,1,2024-02-06 21:00:00
+U10886,42,Male,USA,292,Evening,"TikTok, Twitter",33,11,4,3,Worsened,2,2024-02-06 22:00:00
+U10887,19,Other,India,184,Evening,"Facebook, Snapchat",16,9,4,2,Improved,4,2024-02-06 23:00:00
+U10888,18,Other,Australia,168,Late Night,YouTube,16,7,4,2,Worsened,1,2024-02-07 00:00:00
+U10889,17,Male,India,132,Evening,"Instagram, Snapchat",23,7,5,1,Improved,1,2024-02-07 01:00:00
+U10890,33,Female,Germany,378,Evening,Twitter,16,9,3,3,Neutral,5,2024-02-07 02:00:00
+U10891,34,Female,India,225,Morning,"Twitter, Snapchat, Facebook",20,11,3,3,Neutral,3,2024-02-07 03:00:00
+U10892,39,Female,Australia,211,Late Night,"Instagram, YouTube, Facebook",25,5,4,1,Worsened,1,2024-02-07 04:00:00
+U10893,32,Male,USA,272,Afternoon,"Twitter, Facebook",15,6,4,3,Improved,3,2024-02-07 05:00:00
+U10894,29,Female,Canada,164,Morning,Twitter,27,9,4,2,Improved,1,2024-02-07 06:00:00
+U10895,23,Female,Germany,210,Evening,"Twitter, Instagram, YouTube",4,9,5,2,Worsened,0,2024-02-07 07:00:00
+U10896,31,Female,India,213,Evening,"Snapchat, TikTok, Facebook",30,8,5,2,Neutral,2,2024-02-07 08:00:00
+U10897,28,Male,Germany,174,Evening,"TikTok, Snapchat, YouTube",3,3,4,1,Improved,0,2024-02-07 09:00:00
+U10898,29,Male,India,293,Evening,Facebook,28,9,4,2,Improved,2,2024-02-07 10:00:00
+U10899,15,Male,India,194,Late Night,"Facebook, Twitter, Snapchat",3,9,4,2,Neutral,0,2024-02-07 11:00:00
+U10900,35,Female,India,101,Afternoon,"Facebook, YouTube",33,10,5,1,Neutral,2,2024-02-07 12:00:00
+U10901,36,Male,USA,188,Late Night,TikTok,19,4,4,2,Worsened,3,2024-02-07 13:00:00
+U10902,36,Female,India,227,Evening,"Twitter, TikTok",10,6,3,2,Improved,5,2024-02-07 14:00:00
+U10903,17,Other,USA,147,Evening,"Twitter, Facebook",32,8,5,1,Worsened,0,2024-02-07 15:00:00
+U10904,30,Male,USA,152,Evening,"YouTube, Twitter",9,4,5,1,Neutral,2,2024-02-07 16:00:00
+U10905,37,Female,Canada,171,Afternoon,TikTok,16,8,5,1,Improved,0,2024-02-07 17:00:00
+U10906,39,Male,Canada,295,Late Night,Snapchat,38,13,4,2,Neutral,2,2024-02-07 18:00:00
+U10907,25,Female,India,175,Evening,"TikTok, Facebook, Instagram",21,4,4,1,Worsened,1,2024-02-07 19:00:00
+U10908,26,Male,India,310,Afternoon,"Twitter, YouTube",3,6,2,3,Improved,6,2024-02-07 20:00:00
+U10909,24,Female,India,166,Evening,TikTok,15,5,4,2,Worsened,2,2024-02-07 21:00:00
+U10910,30,Female,India,232,Late Night,Twitter,15,5,4,2,Worsened,2,2024-02-07 22:00:00
+U10911,22,Female,India,178,Evening,"Twitter, Instagram",19,4,4,1,Improved,4,2024-02-07 23:00:00
+U10912,20,Female,India,262,Late Night,"Facebook, Snapchat",17,9,4,2,Improved,4,2024-02-08 00:00:00
+U10913,26,Female,India,131,Afternoon,Twitter,22,4,5,1,Improved,1,2024-02-08 01:00:00
+U10914,38,Female,Germany,262,Morning,"Snapchat, YouTube",5,10,4,2,Worsened,4,2024-02-08 02:00:00
+U10915,42,Female,USA,217,Afternoon,"TikTok, Instagram",13,6,4,2,Improved,2,2024-02-08 03:00:00
+U10916,35,Female,India,165,Evening,Facebook,20,11,5,1,Worsened,6,2024-02-08 04:00:00
+U10917,22,Male,USA,198,Afternoon,"Instagram, YouTube, Facebook",11,7,4,1,Neutral,4,2024-02-08 05:00:00
+U10918,40,Female,India,317,Morning,"YouTube, TikTok",26,12,2,3,Worsened,3,2024-02-08 06:00:00
+U10919,42,Female,India,219,Late Night,TikTok,12,7,4,2,Neutral,4,2024-02-08 07:00:00
+U10920,18,Female,USA,160,Late Night,"Instagram, Snapchat, TikTok",19,13,5,1,Improved,3,2024-02-08 08:00:00
+U10921,40,Male,USA,125,Evening,"TikTok, Snapchat, Instagram",17,10,4,3,Worsened,2,2024-02-08 09:00:00
+U10922,22,Female,India,245,Afternoon,Snapchat,9,13,3,3,Worsened,3,2024-02-08 10:00:00
+U10923,40,Male,Germany,223,Morning,TikTok,18,9,4,1,Neutral,1,2024-02-08 11:00:00
+U10924,42,Female,Australia,258,Morning,"TikTok, Facebook, Twitter",7,11,4,1,Neutral,2,2024-02-08 12:00:00
+U10925,32,Male,USA,107,Evening,Snapchat,14,3,5,1,Neutral,4,2024-02-08 13:00:00
+U10926,42,Female,USA,127,Late Night,"Snapchat, Facebook, Instagram",18,9,5,1,Neutral,2,2024-02-08 14:00:00
+U10927,42,Other,USA,290,Evening,"Snapchat, Facebook",6,5,4,2,Neutral,2,2024-02-08 15:00:00
+U10928,19,Male,India,233,Morning,"Facebook, TikTok",22,7,5,1,Improved,2,2024-02-08 16:00:00
+U10929,23,Other,India,247,Evening,YouTube,20,6,4,1,Worsened,2,2024-02-08 17:00:00
+U10930,18,Male,India,142,Afternoon,"YouTube, TikTok",22,12,5,1,Neutral,3,2024-02-08 18:00:00
+U10931,41,Female,USA,141,Afternoon,"TikTok, Facebook",18,8,4,1,Improved,1,2024-02-08 19:00:00
+U10932,36,Female,USA,279,Evening,"Facebook, Instagram",8,9,4,4,Neutral,3,2024-02-08 20:00:00
+U10933,31,Female,India,282,Evening,"YouTube, Instagram, Twitter",17,8,4,1,Improved,2,2024-02-08 21:00:00
+U10934,23,Female,Germany,133,Morning,"Twitter, Instagram",22,6,5,1,Improved,5,2024-02-08 22:00:00
+U10935,15,Female,Australia,120,Morning,"Twitter, Snapchat, YouTube",8,8,4,1,Neutral,2,2024-02-08 23:00:00
+U10936,35,Male,UK,202,Late Night,"TikTok, Twitter, YouTube",9,3,3,2,Neutral,3,2024-02-09 00:00:00
+U10937,34,Male,USA,154,Afternoon,Snapchat,16,6,5,2,Worsened,3,2024-02-09 01:00:00
+U10938,27,Female,Australia,152,Morning,"Twitter, TikTok, Instagram",15,7,5,1,Worsened,1,2024-02-09 02:00:00
+U10939,42,Female,India,122,Afternoon,"Snapchat, Instagram",17,3,5,2,Improved,4,2024-02-09 03:00:00
+U10940,30,Female,Canada,177,Morning,"Snapchat, Twitter",15,10,5,1,Neutral,2,2024-02-09 04:00:00
+U10941,43,Female,India,129,Afternoon,YouTube,19,13,4,1,Worsened,4,2024-02-09 05:00:00
+U10942,27,Male,Canada,133,Late Night,"Instagram, Facebook, TikTok",27,7,5,1,Improved,1,2024-02-09 06:00:00
+U10943,28,Female,India,230,Afternoon,YouTube,22,7,3,2,Worsened,4,2024-02-09 07:00:00
+U10944,17,Male,Australia,206,Evening,Facebook,18,6,4,1,Worsened,3,2024-02-09 08:00:00
+U10945,43,Female,Australia,243,Evening,YouTube,9,6,3,3,Worsened,3,2024-02-09 09:00:00
+U10946,20,Male,India,94,Evening,Snapchat,12,5,5,2,Improved,0,2024-02-09 10:00:00
+U10947,32,Male,USA,210,Late Night,"TikTok, YouTube",24,9,5,3,Worsened,1,2024-02-09 11:00:00
+U10948,33,Male,Germany,355,Late Night,"Twitter, Facebook",14,8,4,2,Worsened,6,2024-02-09 12:00:00
+U10949,19,Male,USA,183,Morning,Instagram,10,9,5,2,Worsened,0,2024-02-09 13:00:00
+U10950,29,Female,Australia,267,Late Night,"Facebook, Instagram",34,8,4,3,Neutral,4,2024-02-09 14:00:00
+U10951,39,Male,USA,267,Evening,"Snapchat, Twitter, TikTok",30,9,5,3,Worsened,7,2024-02-09 15:00:00
+U10952,16,Male,India,270,Late Night,YouTube,17,7,4,4,Improved,4,2024-02-09 16:00:00
+U10953,24,Male,India,221,Evening,"Twitter, Instagram, TikTok",9,10,3,2,Improved,6,2024-02-09 17:00:00
+U10954,38,Male,India,249,Late Night,"Snapchat, YouTube, Facebook",23,5,3,2,Neutral,4,2024-02-09 18:00:00
+U10955,44,Male,Canada,258,Late Night,"Twitter, TikTok, Facebook",14,8,4,4,Worsened,3,2024-02-09 19:00:00
+U10956,32,Male,India,254,Afternoon,"TikTok, Instagram, Twitter",25,4,3,2,Worsened,3,2024-02-09 20:00:00
+U10957,41,Female,USA,131,Evening,TikTok,14,8,4,1,Worsened,1,2024-02-09 21:00:00
+U10958,27,Female,USA,90,Late Night,"YouTube, Facebook",31,6,5,1,Neutral,1,2024-02-09 22:00:00
+U10959,19,Female,USA,101,Late Night,"Instagram, YouTube, Facebook",13,7,5,1,Improved,0,2024-02-09 23:00:00
+U10960,37,Male,Australia,191,Morning,"Facebook, YouTube, Instagram",36,6,4,2,Worsened,3,2024-02-10 00:00:00
+U10961,38,Male,Germany,251,Evening,TikTok,19,6,3,3,Neutral,6,2024-02-10 01:00:00
+U10962,15,Female,India,132,Afternoon,"YouTube, Instagram",29,8,5,1,Worsened,4,2024-02-10 02:00:00
+U10963,36,Female,Canada,274,Morning,Twitter,13,6,3,2,Neutral,3,2024-02-10 03:00:00
+U10964,15,Male,Canada,174,Evening,"TikTok, Snapchat, Facebook",7,10,5,1,Worsened,3,2024-02-10 04:00:00
+U10965,32,Male,USA,175,Afternoon,"Facebook, Instagram, YouTube",3,8,4,1,Worsened,2,2024-02-10 05:00:00
+U10966,29,Male,Germany,151,Late Night,"Snapchat, Facebook",28,12,4,2,Neutral,4,2024-02-10 06:00:00
+U10967,31,Male,India,78,Afternoon,TikTok,18,12,5,1,Improved,0,2024-02-10 07:00:00
+U10968,25,Male,India,226,Late Night,"TikTok, YouTube",8,8,5,2,Improved,5,2024-02-10 08:00:00
+U10969,35,Female,Australia,329,Morning,"Facebook, Twitter, Snapchat",28,10,4,3,Worsened,3,2024-02-10 09:00:00
+U10970,40,Female,India,205,Afternoon,"Twitter, YouTube, Snapchat",27,11,3,1,Worsened,2,2024-02-10 10:00:00
+U10971,39,Female,Canada,80,Afternoon,Snapchat,29,11,5,2,Worsened,0,2024-02-10 11:00:00
+U10972,36,Female,Australia,264,Afternoon,"Facebook, Instagram, Twitter",7,7,5,1,Improved,3,2024-02-10 12:00:00
+U10973,41,Female,India,96,Morning,"YouTube, Snapchat, Facebook",27,10,5,1,Worsened,0,2024-02-10 13:00:00
+U10974,41,Female,Australia,125,Afternoon,Instagram,21,5,5,1,Neutral,3,2024-02-10 14:00:00
+U10975,31,Female,India,193,Evening,Snapchat,29,15,4,1,Improved,3,2024-02-10 15:00:00
+U10976,27,Male,USA,218,Afternoon,"TikTok, Facebook",22,9,4,2,Worsened,1,2024-02-10 16:00:00
+U10977,15,Male,USA,139,Evening,"Facebook, Snapchat, Instagram",19,7,5,3,Neutral,0,2024-02-10 17:00:00
+U10978,16,Male,Australia,190,Afternoon,TikTok,28,7,4,2,Improved,1,2024-02-10 18:00:00
+U10979,23,Female,India,260,Late Night,Twitter,24,8,4,2,Neutral,1,2024-02-10 19:00:00
+U10980,17,Female,USA,269,Late Night,"Facebook, Snapchat",26,6,4,2,Improved,3,2024-02-10 20:00:00
+U10981,15,Male,UK,297,Evening,Facebook,14,8,3,3,Neutral,2,2024-02-10 21:00:00
+U10982,35,Female,UK,343,Afternoon,"Instagram, Snapchat",16,6,4,2,Improved,6,2024-02-10 22:00:00
+U10983,30,Male,UK,266,Morning,Snapchat,4,7,5,2,Worsened,2,2024-02-10 23:00:00
+U10984,37,Female,India,194,Late Night,Twitter,13,5,5,2,Neutral,3,2024-02-11 00:00:00
+U10985,20,Male,India,270,Morning,"Snapchat, TikTok, Instagram",24,8,4,2,Neutral,4,2024-02-11 01:00:00
+U10986,42,Male,India,242,Afternoon,Snapchat,22,6,5,2,Neutral,0,2024-02-11 02:00:00
+U10987,31,Female,Canada,245,Afternoon,YouTube,10,5,3,2,Worsened,4,2024-02-11 03:00:00
+U10988,19,Male,India,222,Afternoon,Twitter,28,11,4,2,Improved,0,2024-02-11 04:00:00
+U10989,19,Male,India,146,Afternoon,Facebook,41,11,5,2,Worsened,0,2024-02-11 05:00:00
+U10990,20,Male,Germany,138,Late Night,"Facebook, YouTube, Twitter",10,3,5,2,Neutral,3,2024-02-11 06:00:00
+U10991,17,Female,India,203,Morning,"TikTok, Snapchat",16,4,4,2,Improved,2,2024-02-11 07:00:00
+U10992,35,Female,Germany,220,Evening,"TikTok, Facebook",13,11,4,2,Neutral,2,2024-02-11 08:00:00
+U10993,37,Male,UK,162,Morning,"Instagram, YouTube",17,6,5,2,Neutral,0,2024-02-11 09:00:00
+U10994,19,Female,Canada,239,Morning,"Facebook, Instagram, TikTok",20,9,4,2,Worsened,4,2024-02-11 10:00:00
+U10995,35,Female,India,355,Late Night,Twitter,12,3,3,2,Improved,5,2024-02-11 11:00:00
+U10996,19,Male,India,87,Afternoon,"YouTube, Instagram",15,13,5,1,Improved,0,2024-02-11 12:00:00
+U10997,24,Male,UK,250,Late Night,Facebook,18,8,4,2,Improved,1,2024-02-11 13:00:00
+U10998,24,Male,Canada,205,Evening,Facebook,21,8,4,2,Improved,4,2024-02-11 14:00:00
+U10999,33,Male,UK,241,Morning,Snapchat,29,6,4,2,Worsened,3,2024-02-11 15:00:00
